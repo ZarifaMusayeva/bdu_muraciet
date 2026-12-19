@@ -158,6 +158,11 @@ def seed(con):
 app = FastAPI(title="BDU Müraciətlər")
 init_db()
 
+# Zeynəbin Next.js frontend-i (port 3000) bu API-yə müraciət edə bilsin
+from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+                   allow_methods=["*"], allow_headers=["*"])
+
 
 def current_user(authorization: str = Header(None)):
     token = (authorization or "").replace("Bearer ", "")
@@ -206,6 +211,26 @@ def forward_counts(con):
 def is_overdue(r):
     return r["status"] in OPEN_STATUSES and \
         dt.datetime.fromisoformat(r["created_at"]) < dt.datetime.now() - dt.timedelta(days=SLA_DAYS)
+
+
+CONFIDENTIAL = {"psixoloji_yardim"}   # mətni yalnız tələbənin özü və aidiyyəti şöbə görür
+HIDDEN = "🔒 Məxfi müraciət: məzmunu yalnız psixoloji yardım sektoru görür"
+
+
+def redact(user, r):
+    """Rəhbərlik məxfi müraciətin yalnız statusunu və vaxtlarını görür, məzmununu yox."""
+    r["confidential"] = r.get("category") in CONFIDENTIAL
+    if r["confidential"] and user["role"] == "admin":
+        r.update(text=HIDDEN, summary="Məxfi müraciət", answer=None, student="Məxfi", faculty=None)
+        if "history" in r:
+            r["history"] = [dict(h, note="", actor=h["actor"] if h["actor"] == "Sistem" else "Əməkdaş")
+                            for h in r["history"]]
+    return r
+
+
+def deny_admin_on_confidential(user, r):
+    if r.get("category") in CONFIDENTIAL and user["role"] == "admin":
+        raise HTTPException(403, "Məxfi müraciət: yalnız psixoloji yardım sektoru əməliyyat apara bilər")
 
 
 def can_see(user, r):
@@ -322,7 +347,7 @@ def create(body: CreateIn, user=Depends(need("student"))):
     con.commit()
     out = request_row(con, rid)
     con.close()
-    return out
+    return redact(user, out)
 
 
 @app.get("/api/requests")
@@ -344,7 +369,7 @@ def list_requests(user=Depends(current_user), status: Optional[str] = None):
     for r in con.execute(q, args):
         d = dict(r)
         d["overdue"] = is_overdue(d)
-        rows.append(d)
+        rows.append(redact(user, d))
     con.close()
     return rows
 
@@ -356,7 +381,7 @@ def get_request(rid: int, user=Depends(current_user)):
     con.close()
     if not can_see(user, r):
         raise HTTPException(403, "Bu müraciətə baxmaq icazəniz yoxdur")
-    return r
+    return redact(user, r)
 
 
 @app.post("/api/requests/{rid}/status")
@@ -367,12 +392,14 @@ def set_status(rid: int, body: StatusIn, user=Depends(need("staff", "admin"))):
     r = request_row(con, rid)
     if not can_see(user, r):
         raise HTTPException(403, "Bu müraciət sizin şöbəyə aid deyil")
+    deny_admin_on_confidential(user, r)
+    deny_admin_on_confidential(user, r)
     con.execute("UPDATE requests SET status=?, updated_at=? WHERE id=?", (body.status, now(), rid))
     add_history(con, rid, body.status, body.note, user["full_name"])
     con.commit()
     out = request_row(con, rid)
     con.close()
-    return out
+    return redact(user, out)
 
 
 @app.post("/api/requests/{rid}/answer")
@@ -381,6 +408,7 @@ def answer(rid: int, body: AnswerIn, user=Depends(need("staff", "admin"))):
     r = request_row(con, rid)
     if not can_see(user, r):
         raise HTTPException(403, "Bu müraciət sizin şöbəyə aid deyil")
+    deny_admin_on_confidential(user, r)
     t = now()
     con.execute("UPDATE requests SET status='Cavablandı', answer=?, answered_at=?, updated_at=? WHERE id=?",
                 (body.answer.strip(), t, t, rid))
@@ -388,7 +416,7 @@ def answer(rid: int, body: AnswerIn, user=Depends(need("staff", "admin"))):
     con.commit()
     out = request_row(con, rid)
     con.close()
-    return out
+    return redact(user, out)
 
 
 @app.post("/api/requests/{rid}/forward")
@@ -407,7 +435,7 @@ def forward(rid: int, body: ForwardIn, user=Depends(need("staff", "admin"))):
     con.commit()
     out = request_row(con, rid)
     con.close()
-    return out
+    return redact(user, out)
 
 
 @app.post("/api/requests/{rid}/draft")
@@ -417,6 +445,7 @@ def draft(rid: int, user=Depends(need("staff", "admin"))):
     con.close()
     if not can_see(user, r):
         raise HTTPException(403, "Bu müraciət sizin şöbəyə aid deyil")
+    deny_admin_on_confidential(user, r)
     return {"draft": llm.draft_answer(r["text"], r["summary"], r["department"])}
 
 
@@ -438,7 +467,8 @@ def stats(user=Depends(need("admin"))):
         if r["answered_at"]:
             delta = dt.datetime.fromisoformat(r["answered_at"]) - dt.datetime.fromisoformat(r["created_at"])
             hours.append(delta.total_seconds() / 3600)
-    overdue = [{"id": r["id"], "summary": r["summary"], "department": r["department"], "created_at": r["created_at"]}
+    overdue = [{"id": r["id"], "summary": "Məxfi müraciət" if r["category"] in CONFIDENTIAL else r["summary"],
+                "department": r["department"], "created_at": r["created_at"]}
                for r in rows if is_overdue(r)]
     return {"total": len(rows), "by_status": by_status, "by_department": by_dept, "by_category": by_cat,
             "avg_response_hours": round(sum(hours) / len(hours), 1) if hours else None,
@@ -451,7 +481,8 @@ def stats(user=Depends(need("admin"))):
 def radar_view(user=Depends(need("admin"))):
     """Son 24 saatda oxşar müraciətlərin qrupları (mümkün insidentlər). Bazaya yazmır."""
     from radar import find_clusters
-    return find_clusters(list_requests(user=user), hours=24, min_size=3)
+    rows = [r for r in list_requests(user=user) if r["category"] not in CONFIDENTIAL]
+    return find_clusters(rows, hours=24, min_size=3)
 
 
 @app.get("/api/ai-status")
