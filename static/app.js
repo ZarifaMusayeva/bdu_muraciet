@@ -22,7 +22,8 @@ function chips(r) {
   return `<span class="chip s">${esc(r.status)}</span>
           <span class="chip p-${esc(r.priority)}">${esc(r.priority)} prioritet</span>
           <span class="chip">${esc(r.department)}</span>
-          ${r.overdue ? '<span class="chip late">gecikir</span>' : ""}`;
+          ${r.overdue ? '<span class="chip late">gecikir</span>' : ""}
+          ${r.confidential ? '<span class="chip">🔒 məxfi</span>' : ""}`;
 }
 
 // ---------------- Giriş ----------------
