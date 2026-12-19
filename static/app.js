@@ -225,12 +225,22 @@ async function loadAdmin(withList = true) {
     <div class="kpi"><div class="v">${s.total}</div><div class="l">Cəmi müraciət</div></div>
     <div class="kpi"><div class="v">${open}</div><div class="l">Açıq müraciət</div></div>
     <div class="kpi"><div class="v">${s.avg_response_hours ?? "–"}</div><div class="l">Orta cavab müddəti (saat)</div></div>
-    <div class="kpi ${s.overdue.length ? "bad" : ""}"><div class="v">${s.overdue.length}</div><div class="l">${s.sla_days} gündən çox gecikən</div></div>`;
+    <div class="kpi ${s.overdue.length ? "bad" : ""}"><div class="v">${s.overdue.length}</div><div class="l">${s.sla_days} gündən çox gecikən</div></div>
+    <div class="kpi"><div class="v">${s.avg_forwards}</div><div class="l">Orta ötürülmə sayı (ping-pong)</div></div>`;
   $("byDept").innerHTML = bars(s.by_department);
   $("byCat").innerHTML = bars(s.by_category);
   $("overdue").innerHTML = s.overdue.length ? s.overdue.map((o) => `
     <div class="item" onclick="openDetail(${o.id}, 'adminDetail')"><div class="t">#${o.id} · ${esc(o.summary)}</div>
     <div class="sub">${esc(o.department)} · ${fmt(o.created_at)}</div></div>`).join("") : '<p class="muted">Gecikən müraciət yoxdur.</p>';
+  try {
+    const radar = await api("/api/radar");
+    $("radar").innerHTML = radar.length ? radar.map((g) => `
+      <div class="item radar-item" onclick="openDetail(${g.request_ids[0]}, 'adminDetail')">
+        <div class="t">⚠️ ${esc(g.title)}</div>
+        <div class="meta"><span class="chip late">${g.count} müraciət</span><span class="chip">${esc(g.department)}</span></div>
+        <div class="sub">Mümkün insident: eyni problemi bir neçə tələbə yazıb. Müraciətlər: ${g.request_ids.map((i) => "#" + i).join(", ")}</div>
+      </div>`).join("") : '<p class="muted">Kütləvi problem aşkarlanmayıb.</p>';
+  } catch (e) { $("radar").innerHTML = '<p class="muted">Radar əlçatan deyil.</p>'; }
   if (withList) {
     const rows = await api("/api/requests");
     $("allList").innerHTML = rows.map((r) => listItem(r, "openAdminDetail")).join("");

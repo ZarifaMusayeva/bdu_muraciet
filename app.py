@@ -39,15 +39,18 @@ DEPARTMENTS = [
     (GENERAL_DEPT, "AI-ın əmin olmadığı müraciətləri əl ilə yönləndirir"),
     ("Maliyyə şöbəsi", "Təqaüd, ödənişlər, təhsil haqqı"),
     ("Dekanlıq", "Arayışlar, sənədlər, dərs cədvəli, davamiyyət"),
-    ("Tədris şöbəsi", "İmtahanlar, qiymətlər, apellyasiya"),
+    ("Tədrisin təşkili və idarə olunması Mərkəzi", "İmtahan sessiyası, qiymətlər, akademik məzuniyyət, köçürülmə və bərpa, təcrübə"),
     ("Yataqxana idarəsi", "Yataqxana məsələləri"),
     ("Kitabxana", "Kitab və elektron resurslar"),
     ("İT şöbəsi", "Portal, parol, e-poçt, internet"),
+    ("Beynəlxalq əlaqələr şöbəsi", "Mübadilə proqramları, Erasmus, xarici tələbələr"),
+    ("Psixoloji yardım sektoru", "Stress, imtahan qorxusu, psixoloji dəstək (məxfi)"),
 ]
 ROUTING = {
     "teqaud_odenis": "Maliyyə şöbəsi", "arayis_sened": "Dekanlıq", "ders_davamiyyet": "Dekanlıq",
-    "imtahan_qiymet": "Tədris şöbəsi", "yataqxana": "Yataqxana idarəsi", "kitabxana": "Kitabxana",
-    "texniki": "İT şöbəsi", "diger": GENERAL_DEPT,
+    "imtahan_qiymet": "Tədrisin təşkili və idarə olunması Mərkəzi", "yataqxana": "Yataqxana idarəsi", "kitabxana": "Kitabxana",
+    "texniki": "İT şöbəsi", "beynelxalq": "Beynəlxalq əlaqələr şöbəsi",
+    "psixoloji_yardim": "Psixoloji yardım sektoru", "diger": GENERAL_DEPT,
 }
 # (istifadəçi adı, parol, ad soyad, rol, şöbə, fakültə)
 USERS = [
@@ -55,8 +58,9 @@ USERS = [
     ("telebe2", "1234", "Murad Həsənov", "student", None, "Fizika"),
     ("maliyye", "1234", "Nigar Əliyeva", "staff", "Maliyyə şöbəsi", None),
     ("dekanliq", "1234", "Rauf Quliyev", "staff", "Dekanlıq", None),
-    ("tedris", "1234", "Leyla Kərimova", "staff", "Tədris şöbəsi", None),
+    ("tedris", "1234", "Leyla Kərimova", "staff", "Tədrisin təşkili və idarə olunması Mərkəzi", None),
     ("qebul", "1234", "Elvin Babayev", "staff", GENERAL_DEPT, None),
+    ("psixoloq", "1234", "Günay Rəhimova", "staff", "Psixoloji yardım sektoru", None),
     ("admin", "1234", "Tədris prorektoru (demo)", "admin", None, None),
 ]
 
@@ -124,10 +128,16 @@ def seed(con):
         ("telebe", "Portala daxil ola bilmirəm, parolu bərpa etmək lazımdır.",
          "Siz tələbə portalına giriş üçün parolunuzun bərpasını istəyirsiniz.", "texniki", "orta", "Bağlandı", 6),
     ]
+    # Problem radarı üçün: son saatlarda eyni problemi yazan bir neçə tələbə
+    portal = ["Portala girə bilmirəm", "Salam, portala girə bilmirəm!", "Portala gire bilmirem",
+              "Bu gün portala girə bilmirəm"]
+    for i, text in enumerate(portal):
+        demo.append(("telebe2" if i % 2 else "telebe", text, "Siz tələbə portalına daxil ola bilmirsiniz.",
+                     "texniki", "orta", "Yönləndirildi", 0))
     for uname, text, summ, cat, prio, status, days in demo:
         sid = con.execute("SELECT id FROM users WHERE username=?", (uname,)).fetchone()["id"]
         did = con.execute("SELECT department_id FROM routing WHERE category=?", (cat,)).fetchone()[0]
-        created = now(days_ago=days)
+        created = now(days_ago=days) if days else now(hours_ago=1)
         answered = now(days_ago=days - 1) if status in ("Cavablandı", "Bağlandı") else None
         answer = "Müraciətiniz həll olundu. Əlavə sualınız olarsa, bizə yazın." if answered else None
         cur = con.execute(
@@ -182,7 +192,15 @@ def request_row(con, rid):
     out["history"] = [dict(h) for h in con.execute(
         "SELECT status, note, actor, at FROM history WHERE request_id=? ORDER BY id", (rid,))]
     out["overdue"] = is_overdue(out)
+    out["forwards"] = forward_counts(con).get(rid, 0)
     return out
+
+
+def forward_counts(con):
+    """Hər müraciət neçə dəfə başqa şöbəyə ötürülüb ("ping-pong"). Sistemin ilk yönləndirməsi sayılmır."""
+    rows = con.execute("""SELECT request_id, COUNT(*) AS n FROM history
+                          WHERE status='Yönləndirildi' AND actor<>'Sistem' GROUP BY request_id""")
+    return {r["request_id"]: r["n"] for r in rows}
 
 
 def is_overdue(r):
@@ -407,7 +425,9 @@ def stats(user=Depends(need("admin"))):
     con = db()
     rows = [dict(r) for r in con.execute(
         "SELECT r.*, d.name AS department FROM requests r JOIN departments d ON d.id=r.department_id")]
+    fw = forward_counts(con)
     con.close()
+    forwards = [fw.get(r["id"], 0) for r in rows]
     by_status = {s: 0 for s in STATUSES}
     by_dept, by_cat, hours = {}, {}, []
     for r in rows:
@@ -422,7 +442,16 @@ def stats(user=Depends(need("admin"))):
                for r in rows if is_overdue(r)]
     return {"total": len(rows), "by_status": by_status, "by_department": by_dept, "by_category": by_cat,
             "avg_response_hours": round(sum(hours) / len(hours), 1) if hours else None,
-            "overdue": overdue, "sla_days": SLA_DAYS}
+            "overdue": overdue, "sla_days": SLA_DAYS,
+            "avg_forwards": round(sum(forwards) / len(forwards), 2) if forwards else 0,
+            "max_forwards": max(forwards) if forwards else 0}
+
+
+@app.get("/api/radar")
+def radar_view(user=Depends(need("admin"))):
+    """Son 24 saatda oxşar müraciətlərin qrupları (mümkün insidentlər). Bazaya yazmır."""
+    from radar import find_clusters
+    return find_clusters(list_requests(user=user), hours=24, min_size=3)
 
 
 @app.get("/api/ai-status")

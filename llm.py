@@ -10,7 +10,7 @@ import requests
 
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "")
-GEMINI_MODELS = ["gemini-3.5-flash", "gemini-flash-latest", "gemini-3.1-flash-lite"]
+GEMINI_MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash", "gemini-flash-latest"]  # ən sürətlisi birinci
 OPENROUTER_MODELS = ["google/gemma-4-31b-it:free"]
 
 # Kateqoriyalar (açar → təsvir). Şöbəyə bağlanma bazadakı "routing" cədvəlindədir.
@@ -18,21 +18,25 @@ CATEGORIES = {
     "teqaud_odenis": "Təqaüd, təhsil haqqı, ödəniş, borc, maliyyə məsələləri",
     "arayis_sened": "Arayış, sənəd, transkript, tələbə bileti, diplom",
     "ders_davamiyyet": "Dərs cədvəli, davamiyyət, qayıb, müəllimlə bağlı məsələlər",
-    "imtahan_qiymet": "İmtahan, qiymət, kəsr, apellyasiya, sessiya, bal",
+    "imtahan_qiymet": "İmtahan, qiymət, kəsr, apellyasiya, sessiya, akademik məzuniyyət, köçürülmə, bərpa, xaric olunma, təcrübə, tədris planı",
     "yataqxana": "Yataqxana, yerləşmə, otaq, yataqxana şəraiti",
     "kitabxana": "Kitabxana, kitab, elektron resurslar",
-    "texniki": "Tələbə portalı, SMS sistemi, e-poçt, parol, Wi-Fi, kompüter",
+    "texniki": "Tələbə portalı, SMS sistemi, e-poçt, parol, Wi-Fi, Moodle, kompüter",
+    "beynelxalq": "Mübadilə, Erasmus, xaricdə təhsil, viza, xarici tələbə məsələləri",
+    "psixoloji_yardim": "Stress, imtahan qorxusu, narahatlıq, psixoloji dəstək (məxfi)",
     "diger": "Digər və ya aydın deyil",
 }
 
 KEYWORDS = {
-    "teqaud_odenis": ["təqaüd", "teqaud", "ödəniş", "odenis", "pul", "borc", "təhsil haqqı", "maaş", "kart"],
-    "arayis_sened": ["arayış", "arayis", "sənəd", "sened", "transkript", "bilet", "diplom", "spravka"],
-    "ders_davamiyyet": ["cədvəl", "cedvel", "dərs", "ders", "qayıb", "qayib", "davamiyyət", "müəllim", "muellim"],
-    "imtahan_qiymet": ["imtahan", "qiymət", "qiymet", "kəsr", "kesr", "apellyasiya", "sessiya", "bal", "nəticə"],
-    "yataqxana": ["yataqxana", "otaq", "yerləşmə", "obşejitie"],
-    "kitabxana": ["kitabxana", "kitab"],
-    "texniki": ["portal", "sms", "parol", "şifrə", "sifre", "wifi", "wi-fi", "e-poçt", "mail", "sistem", "giriş"],
+    "teqaud_odenis": ["təqaüd", "teqaud", "ödəniş", "odenis", "pul", "borc", "təhsil haqqı", "maaş", "kart", "tehsil haqqi", "qəbz", "kredit", "stipendiya", "стипендия", "taksit", "hesab nömrəsi", "köçürmə"],
+    "arayis_sened": ["arayış", "arayis", "sened", "transkript", "bilet", "diplom", "spravka", "справка", "tələbə bileti", "telebe bileti", "vəsiqə", "senedler", "surət", "hərbi qeydiyyat"],
+    "ders_davamiyyet": ["cədvəl", "cedvel", "qayıb", "qayib", "davamiyyət", "müəllim", "muellim", "dərs cədvəli", "davamiyyet", "qrup dəyişmək", "fənn seçimi", "xəstəlik arayışı", "buraxılmamışam", "расписание", "пропуски"],
+    "imtahan_qiymet": ["imtahan", "qiymət", "qiymet", "kəsr", "kesr", "apellyasiya", "sessiya", "apelyasiya", "kollekvium", "imtahan cədvəli", "neticeler", "ekzamen", "экзамен", "serbest iş", "yay semestri", "dövlət attestasiyası", "akademik məzuniyyət", "köçürülmə", "bərpa", "xaric olunma", "təcrübə", "tədris planı"],
+    "yataqxana": ["yataqxana", "otaq", "yerləşmə", "obşejitie", "yataxana", "ordər", "order", "komendant", "otaq yoldaşı", "isti su", "общежитие", "комната", "qonaq", "yataqxana haqqı", "çıxış"],
+    "kitabxana": ["kitabxana", "kitab", "dərslik", "derslik", "oxucu bileti", "elektron kitabxana", "cərimə", "qaytarmaq", "oxu zalı", "jurnal", "məqalə", "pdf", "книга", "библиотека"],
+    "texniki": ["portal", "sms", "parol", "şifrə", "sifre", "wifi", "wi-fi", "e-poçt", "пароль", "email", "moodle", "kod gəlmir", "sıfırlama", "sayt açılmır", "office"],
+    "beynelxalq": ["erasmus", "mübadilə", "mubadile", "xaricdə təhsil", "viza", "виза", "ikili diplom", "xarici tələbə", "yaşayış icazəsi", "dəstək məktubu", "yay məktəbi", "ingilis dili sertifikatı", "kreditlərin tanınması", "обмен"],
+    "psixoloji_yardim": ["stress", "stres", "imtahan qorxusu", "narahatlıq", "psixoloq", "psixoloji", "yata bilmirəm", "motivasiya", "tək hiss", "həyəcan", "konsentrasiya", "məxfi", "психолог"],
 }
 URGENT = ["təcili", "tecili", "bu gün", "sabah", "son gün", "gecikir", "cərimə", "xaric", "kəsilib", "gəlmədi"]
 
@@ -49,6 +53,10 @@ Kateqoriyaların təsviri:
 {desc}
 Qaydalar: müraciət bir neçə dildə və ya səhvlərlə yazıla bilər. "yüksək" prioritet: son tarix, pul itkisi, xaric olunma riski.
 missing_info-nu yalnız həqiqətən vacib olanda soruş (məsələn: hansı ayın təqaüdü, hansı fənnin imtahanı).
+Tələbə sistemə daxil olub: onun adı, fakültəsi, kursu, tələbə bileti və əlaqə məlumatları artıq məlumdur.
+Bunları və heç bir şəxsi məlumatı (FIN, telefon, kart, tələbə bileti nömrəsi) HEÇ VAXT soruşma.
+Yalnız problemin özü haqqında soruş. Bir sual ver, iki məsələni birləşdirmə.
+Müraciətdə bir neçə məsələ varsa, kateqoriyanı ƏSAS (tələbənin həll olunmasını istədiyi) məsələyə görə seç.
 
 Müraciət:
 \"\"\"{text}\"\"\""""
@@ -72,13 +80,15 @@ def _gemini(prompt, json_mode):
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
                 json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg},
-                timeout=60,
+                timeout=20,
             )
             if r.status_code != 200:
+                print(f"[AI] {model}: {r.status_code} {r.text[:150]}")
                 continue
             parts = r.json()["candidates"][0]["content"]["parts"]
             return "".join(p.get("text", "") for p in parts).strip(), model
-        except Exception:
+        except Exception as e:
+            print(f"[AI] {model}: {e}")
             continue
     return None, None
 
@@ -90,14 +100,32 @@ def _openrouter(prompt, json_mode):
                 "https://openrouter.ai/api/v1/chat/completions",
                 headers={"Authorization": f"Bearer {OPENROUTER_KEY}", "Content-Type": "application/json"},
                 json={"model": model, "temperature": 0.1, "messages": [{"role": "user", "content": prompt}]},
-                timeout=90,
+                timeout=30,
             )
             if r.status_code != 200:
+                print(f"[AI] {model}: {r.status_code} {r.text[:150]}")
                 continue
             return (r.json()["choices"][0]["message"]["content"] or "").strip(), model
-        except Exception:
+        except Exception as e:
+            print(f"[AI] {model}: {e}")
             continue
     return None, None
+
+
+# ---------------- Şəxsi məlumatların maskalanması ----------------
+# AI-a göndərilməzdən əvvəl FIN, telefon, e-poçt və kart nömrəsi gizlədilir. Bazada orijinal mətn qalır.
+_PII = [
+    (re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"), "[E-POÇT]"),
+    (re.compile(r"\b(?:\d[ -]?){15}\d\b"), "[KART]"),
+    (re.compile(r"(?:\+?994|\b0)[\s-]?\(?\d{2}\)?[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}\b"), "[TELEFON]"),
+    (re.compile(r"\b(?=[A-Z0-9]*\d)(?=[A-Z0-9]*[A-Z])[A-Z0-9]{7}\b"), "[FIN]"),
+]
+
+
+def mask_pii(text):
+    for rx, tag in _PII:
+        text = rx.sub(tag, text)
+    return text
 
 
 def ask(prompt, json_mode=False):
@@ -142,7 +170,7 @@ def keyword_analyze(text):
 # ---------------- İctimai funksiyalar ----------------
 def analyze(text):
     prompt = ANALYZE_PROMPT.format(
-        cats=", ".join(CATEGORIES), desc="\n".join(f"- {k}: {v}" for k, v in CATEGORIES.items()), text=text
+        cats=", ".join(CATEGORIES), desc="\n".join(f"- {k}: {v}" for k, v in CATEGORIES.items()), text=mask_pii(text)
     )
     out, model = ask(prompt, json_mode=True)
     data = _parse_json(out) if out else None
@@ -165,7 +193,7 @@ def analyze(text):
 
 
 def draft_answer(text, summary, dept):
-    out, _ = ask(DRAFT_PROMPT.format(dept=dept, text=text, summary=summary))
+    out, _ = ask(DRAFT_PROMPT.format(dept=dept, text=mask_pii(text), summary=mask_pii(summary)))
     return out or (
         "Hörmətli tələbə, müraciətiniz qəbul edilib və araşdırılır. "
         "Nəticə barədə [...] tarixinədək sizə məlumat veriləcək. Hörmətlə, " + dept + "."

@@ -1,0 +1,111 @@
+text,category,alt_category,priority
+elektron kitabxanaya giris ucun hesab lazimdir,kitabxana,,orta
+kimə yazım bilmirəm,diger,,aşağı
+Erasmus programi ucun muraciet nece edilir,beynelxalq,,orta
+psixoloqa yazilmaq ucun nece muraciet edilir,psixoloji_yardim,,aşağı
+teqaudum gelmeyib bu ay,teqaud_odenis,,yüksək
+"Kitabxanada oxu zalında yer yoxdur imtahan vaxtı, əlavə zal açıla bilərmi?",kitabxana,,aşağı
+otagimda soyuducu islemir,yataqxana,,aşağı
+yataqxana ordeni nece alinir,yataqxana,,orta
+"Salam, xəstəxanadan arayış gətirmişəm, qayıblarım silinəcək? Nə vaxt?",ders_davamiyyet,,orta
+imtahandan evvel yata bilmirem narahat oluram,psixoloji_yardim,,orta
+dərs cədvəli dəyişib? bugünkü dərs olacaq?,ders_davamiyyet,,aşağı
+oxucu bileti nece alinir,kitabxana,,aşağı
+spravka s mesta ucheby lazimdir bankdan ötrü,arayis_sened,,orta
+kitabi vaxtinda qaytara bilmedim cerime var?,kitabxana,,orta
+"dekanliga getdim dedi bura gel, bura geldim dedi dekanliga get",diger,,orta
+"gec qalmisam imtahana, avtobus pozulmusdu, yeniden vermek olar",imtahan_qiymet,,yüksək
+imtahan neticesi nece vaxta elan olunur,imtahan_qiymet,,aşağı
+"qrup deyismek isteyirem, mumkundur?",ders_davamiyyet,,aşağı
+pdf derslik nece yukleyim kitabxana saytindan,kitabxana,,aşağı
+mubadile ucun ingilis dili sertifikati hansi lazimdir,beynelxalq,,orta
+tehsil haqqini ikinci hisse ne vaxta qeder odemeliyem?,teqaud_odenis,,orta
+"kniga itdi kitabxanadan alinmisdi, ne etmeliyem",kitabxana,,orta
+"Salam, dekabr ayının təqaüdü hələ də köçürülməyib. Kartda heç nə yoxdur, kirayə pulunu necə ödəyim?",teqaud_odenis,,yüksək
+problem var,diger,,orta
+"Hər yerə getdim, heç kim məsuliyyət daşımır, qiymət də səhvdir, ödəniş də",diger,imtahan_qiymet,orta
+"Davamiyyətə görə imtahana buraxılmamışam, amma imtahan qiymətim portalda görünmür",ders_davamiyyet,imtahan_qiymet,yüksək
+"Təqaüdüm gəlməyib, dekanlıqda dedilər arayış lazımdır, hansı arayışı hardan alım?",teqaud_odenis,arayis_sened,yüksək
+"İmtahan stresi var, gecələr yata bilmirəm, bir də yataqxanada səs-küy olur",psixoloji_yardim,yataqxana,orta
+serbest is qiymeti sistemde gorunmur,imtahan_qiymet,,orta
+motivasiyam yoxdur ne ucun oxudugumu bilmirem,psixoloji_yardim,,orta
+arayis hazirdirmi? 3 gun evvel yazmisdim,arayis_sened,,orta
+ikili diplom proqramı varmı BDU-da?,beynelxalq,,aşağı
+"Dissertasiya mövzum üçün xarici jurnal məqalələrinə çıxış lazımdır, necə əldə edim?",kitabxana,,orta
+wifi qosulmur kampusda,texniki,,aşağı
+office proqrami telebelere pulsuzdur? lisenziya haradan alinir,texniki,,aşağı
+"Arayış lazımdır, amma portala girə bilmirəm parol işləmir",arayis_sened,texniki,orta
+"son vaxtlar cox stress hiss edirem, kimle danisa bilerem",psixoloji_yardim,,orta
+qiymetim yanlis yazilib portalda,imtahan_qiymet,,orta
+yataqxanada yer almaq isteyirem nece muraciet edim,yataqxana,,orta
+kitabxana saat nece ise qeder aciqdir,kitabxana,,aşağı
+xaricde mubadile proqrami var mi,beynelxalq,,aşağı
+"imtahan qorxusu var, əllərim əsir sessiya yaxınlaşanda",psixoloji_yardim,,orta
+"Salam, bir az yorğunam və dərslərə konsentrasiya edə bilmirəm. Psixoloqla görüşmək olar?",psixoloji_yardim,,orta
+bir sualım var,diger,,aşağı
+"universitetde nese problem var, amma ne oldugunu yaza bilmirem",diger,,aşağı
+portala girə bilmirəm parol yanlışdır,texniki,,orta
+"otaq yoldasim ile problem var, otagi deyismek mumkundur",yataqxana,,orta
+"Salam, xarici ölkədə yay məktəbinə getmək istəyirəm, universitetdən dəstək məktubu lazımdır",beynelxalq,,orta
+"bu hefte cədvəl hələ qoyulmayıb, dərslərimiz nə vaxtdır?",ders_davamiyyet,,aşağı
+"ish yerine arayis lazimdir, sabaha kimi lazimdir",arayis_sened,,yüksək
+"yataqxanadan cixmaq isteyirem, hansi senedleri imzalatmaliyam",yataqxana,,orta
+"стресс из-за сессии, не могу собраться, можно к психологу",psixoloji_yardim,,orta
+"Kollekviumdan 14 almışam, müəllim 17 deyib, kim düzəldə bilər?",imtahan_qiymet,,orta
+"İmtahandan kəsilmişəm, təqaüdüm kəsilər? Nə etməliyəm",imtahan_qiymet,teqaud_odenis,yüksək
+novbeti semestr ucun fenn secimi nece olur,ders_davamiyyet,,orta
+"Elektron kitabxanaya girmək üçün parol lazımdır, işləmir",kitabxana,texniki,orta
+parolu unutmusam nece berpa edim,texniki,,orta
+"стипендия не пришла уже 2 недели, что делать",teqaud_odenis,,yüksək
+"kesrim var, yeniden vere bilerem? ne vaxt?",imtahan_qiymet,,yüksək
+"mene psixoloji komek lazimdir amma utanıram, mexfi olur?",psixoloji_yardim,,orta
+otaqda isti su yoxdur ikinci gundur,yataqxana,,orta
+"apelyasiya nece verilir, nece gun vaxt var",imtahan_qiymet,,yüksək
+Parol sıfırlama kodu gəlmir və sabah imtahan portalda olacaq,texniki,imtahan_qiymet,yüksək
+"в комнате не работает душ, кому писать",yataqxana,,orta
+"prepodavatel menim davamiyyetimi sehv yazib, 2 defe gelmisem amma qayib qoyub",ders_davamiyyet,,orta
+telebe bileti itirmisem yenisini nece alim,arayis_sened,,orta
+"qayiblarim cox olub xestelik sebebine, spravkani kime verim",ders_davamiyyet,,orta
+"ekzamen sabah, auditoriya hansidir bilmirem",imtahan_qiymet,,orta
+xarici universitetle emekdasliq muqavilesi hansi fakulteler ucundur,beynelxalq,,aşağı
+akademik mezuniyyet ucun hansi senedler lazimdir,arayis_sened,,orta
+"Yeni şəhərdə tək hiss edirəm, uyğunlaşa bilmirəm. Dəstək qrupu var?",psixoloji_yardim,,orta
+imtahan cədvəli hələ yoxdur sessiya başlayır,imtahan_qiymet,,orta
+"tələbə vəsiqəmdə ad səhv yazılıb, düzəltmək olar?",arayis_sened,,orta
+sayt acilmir portal ise dusmur,texniki,,orta
+odenish ucun hansi bank hesabina pul yatirim,teqaud_odenis,,orta
+"turkiyede 1 semestr oxumaq istəyirəm, kreditlər tanınacaq?",beynelxalq,,orta
+"Hörmətli rəhbərlik, vəziyyət çox çətindir, xahiş edirəm kömək edin",diger,,orta
+что делать если все плохо,diger,,orta
+"xarici telebe kimi oxuyuram, yasayis icazesi uzatmaq lazimdir",beynelxalq,,yüksək
+tələbə e-poçtuna doğrulama kodu gəlmir,texniki,,orta
+"Erasmusa gedirəm, təqaüdüm dayanacaq? Mühasibatlığa soruşdum bilmirlər",beynelxalq,teqaud_odenis,orta
+komek lazimdir,diger,,aşağı
+sorgu,diger,,aşağı
+"для обмена нужна виза, справка от университета нужна",beynelxalq,,orta
+davamiyyete gore imtahana buraxilmamisam yeniden? 25 faiz qayibim var,ders_davamiyyet,,yüksək
+"diplomun surəti və qiymət cədvəli üçün müraciət etmək istəyirəm, hansı sənədləri gətirim?",arayis_sened,,aşağı
+"пароль от портала не подходит, сброс не приходит",texniki,,orta
+salam,diger,,aşağı
+"Yataqxana haqqını ödəmişəm amma yer verilməyib, qəbz də var",yataqxana,teqaud_odenis,yüksək
+"Moodle-da fənn görünmür, qeydiyyatdan keçmişəm amma boş səhifə açılır",texniki,,orta
+"heyecan basir, auditoriyada cavab verende donuram",psixoloji_yardim,,aşağı
+"yarisda idim universiteti temsil edirdim, qayib kimi yazilib",ders_davamiyyet,,orta
+tehsil haqqinin taksitle odenilmesi mumkundur?,teqaud_odenis,,aşağı
+"yataqxana komendantina catmaq istəyirəm, otaqda qaz iyi var",yataqxana,,yüksək
+kitabxanada derslik tapa bilmirem,kitabxana,,aşağı
+transkript lazimdi,arayis_sened,,orta
+"Təhsil haqqı borcum görünür portalda, amma mən ödəmişəm. qəbz var",teqaud_odenis,,yüksək
+"sabah ucun cedvelde dersimiz gorunmur, qrupda hamı çaşıb",ders_davamiyyet,,aşağı
+kitabi ne qeder muddete goturmek olar,kitabxana,,aşağı
+"Kreditlə oxuyuram, bank təhsil haqqını göndərib amma sistemdə ödənilməyib kimi görünür",teqaud_odenis,,yüksək
+"online imtahan zamanı sistem dondu, cavablarim silindi",texniki,,yüksək
+Yataqxana haqqını nə vaxt ödəməliyəm və nə qədərdir?,yataqxana,,orta
+"Salam, hərbi qeydiyyat üçün arayış (spravka) lazımdır, nə qədər vaxta hazır olur?",arayis_sened,,orta
+universitet emailime giris ede bilmirem,texniki,,orta
+yuksek bal teqaudu ne qeder olur bu semestr,teqaud_odenis,,aşağı
+"sosial teqaud ucun muraciet etmisem, netice ne oldu bilmirem",teqaud_odenis,,orta
+erasmus neticeleri ne vaxt elan olunur,beynelxalq,,orta
+qonaq getirmek olarmi yataqxanaya,yataqxana,,aşağı
+ikinci ixtisasa kecid ucun muraciet nece edilir,arayis_sened,,orta
+"Qiymətimi yoxlamaq istəyirəm, imtahan vərəqəmə baxmaq olar?",imtahan_qiymet,,orta

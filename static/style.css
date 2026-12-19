@@ -48,7 +48,7 @@ button:disabled { opacity: .5; cursor: wait; }
 .answer { background: #f0f7f3; border-left: 4px solid var(--green); padding: 10px 12px; border-radius: 6px; margin: 10px 0; }
 .orig { background: #fafafa; border: 1px dashed var(--line); padding: 10px 12px; border-radius: 6px; font-size: .92em; }
 
-.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 18px; }
 @media (max-width: 820px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
 .kpi { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
 .kpi .v { font-size: 1.8em; font-weight: 700; color: var(--blue); }
