@@ -33,24 +33,33 @@ STATUSES = ["Qəbul edildi", "Yönləndirildi", "İcrada", "Cavablandı", "Bağl
 OPEN_STATUSES = ("Qəbul edildi", "Yönləndirildi", "İcrada")
 SLA_DAYS = 3                 # bu qədər gün cavabsız qalan müraciət "gecikən" sayılır
 MIN_CONFIDENCE = 0.6         # AI bundan az əmindirsə, müraciət ümumi qəbula düşür
-GENERAL_DEPT = "Ümumi qəbul"
+GENERAL_DEPT = "Sənədlər və Müraciətlərlə iş şöbəsi"
 
 DEPARTMENTS = [
-    (GENERAL_DEPT, "AI-ın əmin olmadığı müraciətləri əl ilə yönləndirir"),
+    (GENERAL_DEPT, "Ərizə, şikayət, təklif, arxiv arayışı; AI-ın əmin olmadığı müraciətləri əl ilə yönləndirir"),
     ("Maliyyə şöbəsi", "Təqaüd, ödənişlər, təhsil haqqı"),
     ("Dekanlıq", "Arayışlar, sənədlər, dərs cədvəli, davamiyyət"),
     ("Tədrisin təşkili və idarə olunması Mərkəzi", "İmtahan sessiyası, qiymətlər, akademik məzuniyyət, köçürülmə və bərpa, təcrübə"),
     ("Yataqxana idarəsi", "Yataqxana məsələləri"),
-    ("Kitabxana", "Kitab və elektron resurslar"),
-    ("İT şöbəsi", "Portal, parol, e-poçt, internet"),
-    ("Beynəlxalq əlaqələr şöbəsi", "Mübadilə proqramları, Erasmus, xarici tələbələr"),
+    ("Elmi Kitabxana", "Kitab və elektron resurslar"),
+    ("İnformasiya Texnologiyaları Mərkəzi", "Portal, parol, e-poçt, internet"),
+    ("Beynəlxalq əlaqələr şöbəsi", "Mübadilə proqramları, Erasmus, ikili diplom, yay məktəbləri"),
     ("Psixoloji yardım sektoru", "Stress, imtahan qorxusu, psixoloji dəstək (məxfi)"),
+    ("Elmi fəaliyyətin təşkili və innovasiyalar Mərkəzi", "Tələbə elmi cəmiyyəti, konfranslar, qrantlar, elmi məqalə, patent, startap"),
+    ("Xarici tələbələrlə iş şöbəsi", "Əcnəbi tələbələr: yaşayış icazəsi, təhsil kartı, tibbi sığorta, adaptasiya"),
+    ("Humanitar məsələlər və gənclər siyasəti şöbəsi", "Tələbə təşkilatları, könüllülük, tədbirlər, müsabiqələr"),
+    ("Mədəniyyət-yaradıcılıq Mərkəzi", "Rəqs, xor, ansambl, dram və rəsm dərnəkləri, festivallar"),
+    ("İdman-Sağlamlıq Mərkəzi", "İdman komandaları, idman zalı, hovuz, turnirlər"),
 ]
 ROUTING = {
     "teqaud_odenis": "Maliyyə şöbəsi", "arayis_sened": "Dekanlıq", "ders_davamiyyet": "Dekanlıq",
-    "imtahan_qiymet": "Tədrisin təşkili və idarə olunması Mərkəzi", "yataqxana": "Yataqxana idarəsi", "kitabxana": "Kitabxana",
-    "texniki": "İT şöbəsi", "beynelxalq": "Beynəlxalq əlaqələr şöbəsi",
-    "psixoloji_yardim": "Psixoloji yardım sektoru", "diger": GENERAL_DEPT,
+    "imtahan_qiymet": "Tədrisin təşkili və idarə olunması Mərkəzi", "yataqxana": "Yataqxana idarəsi", "kitabxana": "Elmi Kitabxana",
+    "texniki": "İnformasiya Texnologiyaları Mərkəzi", "beynelxalq": "Beynəlxalq əlaqələr şöbəsi",
+    "psixoloji_yardim": "Psixoloji yardım sektoru", "elm_innovasiya": "Elmi fəaliyyətin təşkili və innovasiyalar Mərkəzi",
+    "xarici_telebe": "Xarici tələbələrlə iş şöbəsi",
+    "gencler_siyaseti": "Humanitar məsələlər və gənclər siyasəti şöbəsi",
+    "medeniyyet": "Mədəniyyət-yaradıcılıq Mərkəzi", "idman": "İdman-Sağlamlıq Mərkəzi",
+    "diger": GENERAL_DEPT,
 }
 # (istifadəçi adı, parol, ad soyad, rol, şöbə, fakültə)
 USERS = [

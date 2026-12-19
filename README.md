@@ -25,7 +25,7 @@ Bazanı sıfırlamaq üçün `bdu.db` faylını silin. Demo data yenidən yarana
 ## AI necə işləyir (`llm.py`)
 - Sıra: **Gemini → OpenRouter (Gemma 4 31B, pulsuz) → açar söz qaydaları**. Açar yoxdursa və ya internet kəsilsə, sistem dayanmır.
 - AI yalnız **kateqoriyanı** seçir. Şöbəni `routing` cədvəli təyin edir, ona görə AI şöbə adı uydura bilməz.
-- AI əminliyi 60%-dən aşağıdırsa, müraciət **Ümumi qəbul**a düşür və orada insan yönləndirir.
+- AI əminliyi 60%-dən aşağıdırsa, müraciət **Sənədlər və Müraciətlərlə iş şöbəsi**nə düşür və orada insan yönləndirir.
 - Şöbə işçisi üçün **AI cavab qaralaması**: bilinməyən fakt yerinə `[...]` qoyulur.
 
 ## Struktur
@@ -51,3 +51,10 @@ static/         frontend: index.html, app.js, style.css (framework-süz)
 - Tez-tez verilən suallara (FAQ) avtomatik cavab, müraciət yaratmadan
 - AI dəqiqliyinin test dataseti ilə ölçülməsi (slayd üçün %)
 - Universitetin SSO sistemi ilə giriş, parollar üçün bcrypt
+
+## Test nəticələri (açar söz rejimi, AI-sız)
+- 15 kateqoriya, 14 şöbə.
+- `python eval.py tests.csv`: kateqoriya 91% (188/206), prioritet 79%.
+- `tests_kor.csv` (Əlinin kor testi, 40 nümunə): **düzəlişdən əvvəl** kateqoriya 75%, prioritet 50%; düzəlişdən sonra 98% / 100%.
+  Düzəlişlər bu testə baxılaraq edildiyi üçün növbəti kor test real rəqəmi göstərəcək.
+- Təhlükəsizlik halları (qaz, yanğın, elektrik, huşunu itirmə, özünə zərər) AI nə desə də həmişə **yüksək** prioritet alır.

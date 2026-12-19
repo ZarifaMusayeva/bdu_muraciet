@@ -45,7 +45,10 @@ for i, r in enumerate(rows, 1):
     engines[a.get("engine") or "?"] += 1
     if not ok:
         confusions[(truth, a["category"])] += 1
+    p_true = (r.get("priority") or "").strip()
     results.append({"text": r["text"], "true": truth, "predicted": a["category"], "ok": ok,
+                    "priority_true": p_true, "priority_pred": a["priority"],
+                    "priority_ok": (a["priority"] == p_true) if p_true else "",
                     "confidence": a["confidence"], "engine": a.get("engine")})
     print(f"{i:3}/{len(rows)} {'✓' if ok else '✗'} {truth:16} → {a['category']:16} ({a['confidence']:.2f})")
     time.sleep(delay)
@@ -59,6 +62,13 @@ if confusions:
     print("\nƏn çox qarışdırılanlar (düzgün → AI-ın cavabı):")
     for (t, p), n in confusions.most_common(5):
         print(f"  {t} → {p}: {n} dəfə")
+pr = [x for x in results if x["priority_true"]]
+if pr:
+    print(f"\nPRİORİTET DƏQİQLİYİ: {sum(x['priority_ok'] for x in pr)}/{len(pr)} = {sum(x['priority_ok'] for x in pr) / len(pr):.0%}")
+    for lvl in ("yüksək", "orta", "aşağı"):
+        g = [x for x in pr if x["priority_true"] == lvl]
+        if g:
+            print(f"  {lvl:7} {sum(x['priority_ok'] for x in g)}/{len(g)}")
 print("\nHansı model cavab verdi:", dict(engines))
 
 with open("eval_result.csv", "w", newline="", encoding="utf-8-sig") as f:
