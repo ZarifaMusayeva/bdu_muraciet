@@ -1,41 +1,41 @@
-﻿text,category,priority
-"Arayışda ixtisasımın adı səhv yazılıb düzəltdirmək istəyirəm","arayis_sened","orta"
-"Təcili bir sualım var tələbə bileti almaq üçün şəkil lazımdır?","arayis_sened","aşağı"
-"Sabah dekanlıqdan arayış götürmək mümkündür?","arayis_sened","aşağı"
-"İşə qəbul üçün diplomun təsdiqli surətini günortaya qədər verməsəm vakansiyanı itirəcəm","arayis_sened","yüksək"
-"Telebe vesiqemin ustundeki yazi silinib yenisi ile evez etmek isteyirem","arayis_sened","orta"
-"Erasmus proqramında iştirak üçün neçə dil bilmək lazımdır?","beynelxalq","aşağı"
-"У меня сегодня заканчивается срок подачи документов на обмен а приглашение до сих пор не отправили","beynelxalq","yüksək"
-"Xaricdə oxuduğum semestrin kreditləri hələ də tanınmayıb. Kimə müraciət edim?","beynelxalq","orta"
-"Bu gün dərs cədvəlinə hardan baxa bilərəm?","ders_davamiyyet","aşağı"
-"Mühazirədə iştirak etmişdim amma müəllim mənə qayıb yazıb","ders_davamiyyet","orta"
-"ders cedvelinde eyni fenn iki defe yazilib hansina getmeliyik","ders_davamiyyet","orta"
-"qayibim sehv hesablanib bu gun siyahi tesdiqlense imtahana buraxilmayacam","ders_davamiyyet","yüksək"
-"Auditoriyada bir tələbə huşunu itirib özünə gəlmir müəllim də burda yoxdu","diger","yüksək"
-"Fakültənin tələbə klubuna yazılmışdım amma siyahıda adımı tapa bilmirəm","diger","orta"
-"Elmi məqaləmi tələbə konfransına göndərmişəm amma təsdiq məktubu gəlməyib","elm_innovasiya","orta"
-"Bu gün elmi konfransların siyahısını hansı səhifədən tapa bilərəm?","elm_innovasiya","aşağı"
-"Konfransa tezis qəbulunun bitməsinə yarım saat qalır faylı yükləyəndə xəta verir","elm_innovasiya","yüksək"
-"İmtahana buraxılış siyahısında adım yoxdur imtahanın başlamasına 40 dəqiqə qalıb","imtahan_qiymet","yüksək"
-"apelyasiya ucun muraciet saat 5de baglanir sistem ise erizemi qebul elemir","imtahan_qiymet","yüksək"
-"imtahan balimla muellimin dediyi bal ust uste dusmur yoxlanilmasini isteyirem","imtahan_qiymet","orta"
-"Sabah kitabxana saat neçədə açılır?","kitabxana","aşağı"
-"Kitabxanaya qaytardığım kitab hələ də mənim adıma qeyd olunub","kitabxana","orta"
-"Kitabxanadan maksimum neçə kitab götürə bilərik?","kitabxana","aşağı"
-"Universitetdə tələbələr üçün pulsuz psixoloq xidməti var mı?","psixoloji_yardim","aşağı"
-"Son vaxtlar özümə zərər vermək fikirləri gəlir və hazırda tək qalmaqdan qorxuram","psixoloji_yardim","yüksək"
-"Semestr başlayandan qrup yoldaşlarıma uyğunlaşa bilmirəm psixoloqla görüşmək istərdim","psixoloji_yardim","orta"
-"teqaud kartimi deyismisem amma sistemde hele kohne hesab gorunur","teqaud_odenis","orta"
-"Təhsil haqqını ödəyəndə hesabımdan eyni məbləğ üç dəfə çıxıldı","teqaud_odenis","yüksək"
-"Təqaüd almaq üçün minimum ortalama neçə olmalıdır?","teqaud_odenis","aşağı"
-"Стипендия пришла меньше обычного хотелось бы узнать причину","teqaud_odenis","orta"
-"Yay məktəbi üçün ödədiyim məbləği geri almaq üçün son iki saatdır. Geri ödəniş bölməsi açılmır","teqaud_odenis","yüksək"
-"Не могу зайти в университетскую почту уже несколько дней","texniki","orta"
-"Onlayn imtahanın ortasında hesabımdan çıxdı indi geri daxil ola bilmirəm. Vaxt gedir","texniki","yüksək"
-"Portalda profil şəklimi dəyişirəm yadda saxlamır","texniki","orta"
-"Universitet hesabıma başqası daxil olub mənim adımdan müraciətlər göndərir","texniki","yüksək"
-"Yataqxanada rozetkadan qığılcım çıxır yanıq iyi də gəlir","yataqxana","yüksək"
-"yataqxanada boru partliyib su otaga dolur elektrik naqillerine catir","yataqxana","yüksək"
-"yataqxanada internetden istifade pulsuzdu?","yataqxana","aşağı"
-"В общежитии не работает стиральная машина на нашем этаже","yataqxana","orta"
-"Yataqxananın dəhlizində tüstü var yanğın siqnalı da işləmir","yataqxana","yüksək"
+text,category,priority
+Arayışda ixtisasımın adı səhv yazılıb düzəltdirmək istəyirəm,arayis_sened,orta
+Təcili bir sualım var tələbə bileti almaq üçün şəkil lazımdır?,arayis_sened,aşağı
+Sabah dekanlıqdan arayış götürmək mümkündür?,arayis_sened,aşağı
+İşə qəbul üçün diplomun təsdiqli surətini günortaya qədər verməsəm vakansiyanı itirəcəm,tehsil_senedleri,yüksək
+Telebe vesiqemin ustundeki yazi silinib yenisi ile evez etmek isteyirem,arayis_sened,orta
+Erasmus proqramında iştirak üçün neçə dil bilmək lazımdır?,beynelxalq,aşağı
+У меня сегодня заканчивается срок подачи документов на обмен а приглашение до сих пор не отправили,beynelxalq,yüksək
+Xaricdə oxuduğum semestrin kreditləri hələ də tanınmayıb. Kimə müraciət edim?,beynelxalq,orta
+Bu gün dərs cədvəlinə hardan baxa bilərəm?,ders_davamiyyet,aşağı
+Mühazirədə iştirak etmişdim amma müəllim mənə qayıb yazıb,ders_davamiyyet,orta
+ders cedvelinde eyni fenn iki defe yazilib hansina getmeliyik,ders_davamiyyet,orta
+qayibim sehv hesablanib bu gun siyahi tesdiqlense imtahana buraxilmayacam,ders_davamiyyet,yüksək
+Auditoriyada bir tələbə huşunu itirib özünə gəlmir müəllim də burda yoxdu,diger,yüksək
+Fakültənin tələbə klubuna yazılmışdım amma siyahıda adımı tapa bilmirəm,diger,orta
+Elmi məqaləmi tələbə konfransına göndərmişəm amma təsdiq məktubu gəlməyib,elm_innovasiya,orta
+Bu gün elmi konfransların siyahısını hansı səhifədən tapa bilərəm?,elm_innovasiya,aşağı
+Konfransa tezis qəbulunun bitməsinə yarım saat qalır faylı yükləyəndə xəta verir,elm_innovasiya,yüksək
+İmtahana buraxılış siyahısında adım yoxdur imtahanın başlamasına 40 dəqiqə qalıb,imtahan_qiymet,yüksək
+apelyasiya ucun muraciet saat 5de baglanir sistem ise erizemi qebul elemir,imtahan_qiymet,yüksək
+imtahan balimla muellimin dediyi bal ust uste dusmur yoxlanilmasini isteyirem,imtahan_qiymet,orta
+Sabah kitabxana saat neçədə açılır?,kitabxana,aşağı
+Kitabxanaya qaytardığım kitab hələ də mənim adıma qeyd olunub,kitabxana,orta
+Kitabxanadan maksimum neçə kitab götürə bilərik?,kitabxana,aşağı
+Universitetdə tələbələr üçün pulsuz psixoloq xidməti var mı?,psixoloji_yardim,aşağı
+Son vaxtlar özümə zərər vermək fikirləri gəlir və hazırda tək qalmaqdan qorxuram,psixoloji_yardim,yüksək
+Semestr başlayandan qrup yoldaşlarıma uyğunlaşa bilmirəm psixoloqla görüşmək istərdim,psixoloji_yardim,orta
+teqaud kartimi deyismisem amma sistemde hele kohne hesab gorunur,teqaud_odenis,orta
+Təhsil haqqını ödəyəndə hesabımdan eyni məbləğ üç dəfə çıxıldı,teqaud_odenis,yüksək
+Təqaüd almaq üçün minimum ortalama neçə olmalıdır?,teqaud_odenis,aşağı
+Стипендия пришла меньше обычного хотелось бы узнать причину,teqaud_odenis,orta
+Yay məktəbi üçün ödədiyim məbləği geri almaq üçün son iki saatdır. Geri ödəniş bölməsi açılmır,teqaud_odenis,yüksək
+Не могу зайти в университетскую почту уже несколько дней,texniki,orta
+Onlayn imtahanın ortasında hesabımdan çıxdı indi geri daxil ola bilmirəm. Vaxt gedir,texniki,yüksək
+Portalda profil şəklimi dəyişirəm yadda saxlamır,texniki,orta
+Universitet hesabıma başqası daxil olub mənim adımdan müraciətlər göndərir,texniki,yüksək
+Yataqxanada rozetkadan qığılcım çıxır yanıq iyi də gəlir,yataqxana,yüksək
+yataqxanada boru partliyib su otaga dolur elektrik naqillerine catir,yataqxana,yüksək
+yataqxanada internetden istifade pulsuzdu?,yataqxana,aşağı
+В общежитии не работает стиральная машина на нашем этаже,yataqxana,orta
+Yataqxananın dəhlizində tüstü var yanğın siqnalı da işləmir,yataqxana,yüksək

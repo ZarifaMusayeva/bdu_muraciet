@@ -3,46 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BDU · Tələbə müraciətləri</title>
-<meta name="theme-color" content="#0f3a68">
-<link rel="stylesheet" href="/static/style.css">
+<title>BDU · Lumen: tələbə müraciətləri</title>
+<meta name="theme-color" content="#0a1f5c">
+<link rel="stylesheet" href="/static/fonts.css?v=14">
+<link rel="stylesheet" href="/static/style.css?v=14">
 </head>
-<body>
-<header>
-  <div class="brand">BDU · Tələbə müraciətləri</div>
-  <div id="who"></div>
+<body data-mode="login">
+<header class="top" id="top" hidden>
+  <a class="logo" href="#" data-view="home"><img src="/static/assets/seal.png" alt=""><b>BDU</b><span>Bakı Dövlət<br>Universiteti</span></a>
+  <nav id="stuNav" class="topnav" aria-label="Tələbə menyusu" hidden>
+    <a href="#" data-view="home" aria-current="page">Ana səhifə</a>
+    <a href="#" data-view="mine">Müraciətlərim <span class="badge" id="mineBadge" hidden>0</span></a>
+    <a href="#" data-view="help">Kömək</a>
+  </nav>
+  <div class="tools" id="who"></div>
 </header>
 
 <main>
-  <!-- Giriş -->
-  <section id="login" class="card narrow">
-    <h2>Sistemə giriş</h2>
-    <label>İstifadəçi adı <input id="lu" autocomplete="username"></label>
-    <label>Parol <input id="lp" type="password" autocomplete="current-password"></label>
-    <button id="loginBtn">Daxil ol</button>
-    <p class="err" id="loginErr" role="alert"></p>
-    <details class="hint"><summary>Demo hesablar (parol: 1234)</summary>
-      <code>telebe</code> tələbə · <code>maliyye</code> Maliyyə şöbəsi · <code>dekanliq</code> Dekanlıq ·
-      <code>tedris</code> Tədris mərkəzi · <code>psixoloq</code> Psixoloji yardım · <code>qebul</code> Müraciətlərlə iş şöbəsi · <code>admin</code> rəhbərlik
-    </details>
+  <!-- Giriş: kampus fotosu, emblem, şüşə sahələr -->
+  <section id="login" class="login-page">
+    <div class="login-box">
+      <img class="seal-big" src="/static/assets/seal_big.png" alt="Bakı Dövlət Universiteti emblemi">
+      <p class="tagline"><span class="lamp" aria-hidden="true"></span>Lumen · tələbə müraciətləri</p>
+      <div id="loginPane">
+                <label for="lu">Login</label>
+        <div class="field"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><input id="lu" autocomplete="username" placeholder="E-poçt və ya istifadəçi adı"></div>
+        <label for="lp">Parol</label>
+        <div class="field"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><input id="lp" type="password" autocomplete="current-password" placeholder="Şifrə"></div>
+        <button id="loginBtn" class="btn-white">Daxil ol</button>
+        <p class="err" id="loginErr" role="alert"></p>
+        <p class="switch"><a href="#" id="toReset">Parolu unutmusunuz?</a></p>
+        <p class="switch">Tələbəsiniz və hesabınız yoxdur? <a href="#" id="toReg">Qeydiyyatdan keçin</a></p>
+        <details class="hint"><summary>Şöbə və demo hesabları (parol: 1234)</summary>
+          Tələbə: <code>telebe</code>. Şöbələr: <code>maliyye</code>, <code>dekanliq</code>, <code>tedris</code>, <code>psixoloq</code>,
+          <code>it</code>, <code>yataqxana</code>, <code>kitabxana</code>, <code>beynelxalq</code>, <code>xarici</code>, <code>elm</code>,
+          <code>gencler</code>, <code>medeniyyet</code>, <code>idman</code>, <code>senedler</code>, <code>karyera</code>, <code>hemkarlar</code>. Admin (Sənədlər və Müraciətlərlə iş şöbəsi): <code>admin</code>.
+          Mock LMS tələbəsi kimi qeydiyyat üçün, məsələn: <code>orxanrustemov433@outlook.com</code>
+        </details>
+      </div>
+
+      <!-- Tələbə qeydiyyatı: e-poçt LMS-də yoxlanır, kod göndərilir, məlumatlar LMS-dən gəlir -->
+      <div id="regPane" hidden>
+        <h2>Tələbə qeydiyyatı</h2>
+        <p class="muted">LMS-də qeyd olunan e-poçtunuzu yazın. Adınız, fakültəniz və ixtisasınız avtomatik gələcək.</p>
+        <label>E-poçt <input id="rEmail" type="email" autocomplete="email" maxlength="120"></label>
+        <button id="regSend">Kod göndər</button>
+        <div id="regStep2" hidden>
+          <p class="muted" id="regMsg" role="status"></p>
+          <label>E-poçta gələn 6 rəqəmli kod <input id="rCode" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label>
+          <label>Parol təyin edin <input id="rPass" type="password" autocomplete="new-password" maxlength="128"></label>
+          <p class="muted">Ən azı 8 simvol, içində hərf və rəqəm olsun.</p>
+          <button id="regBtn">Qeydiyyatı tamamla</button>
+        </div>
+        <p class="err" id="regErr" role="alert"></p>
+        <p class="switch">Hesabınız var? <a href="#" class="toLogin">Daxil olun</a></p>
+        <p class="muted">Şöbə əməkdaşları qeydiyyatdan keçmir: onların hesablarını admin verir.</p>
+      </div>
+
+      <!-- Parolu unutmuşam -->
+      <div id="resetPane" hidden>
+        <h2>Parolu yeniləmək</h2>
+        <p class="muted">Hesabınızın e-poçtunu yazın: ora parolu yeniləmək üçün kod göndəriləcək.</p>
+        <label>E-poçt <input id="pEmail" type="email" autocomplete="email" maxlength="120"></label>
+        <button id="pSend">Kod göndər</button>
+        <div id="pStep2" hidden>
+          <p class="muted" id="pMsg" role="status"></p>
+          <label>E-poçta gələn 6 rəqəmli kod <input id="pCode" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label>
+          <label>Yeni parol <input id="pPass" type="password" autocomplete="new-password" maxlength="128"></label>
+          <p class="muted">Ən azı 8 simvol, içində hərf və rəqəm olsun.</p>
+          <button id="pBtn">Parolu yenilə</button>
+        </div>
+        <p class="err" id="pErr" role="alert"></p>
+        <p class="switch"><a href="#" class="toLogin">Girişə qayıt</a></p>
+        <p class="muted">Şöbə əməkdaşısınızsa və parolu unutmusunuzsa, admin (Sənədlər və Müraciətlərlə iş şöbəsi) ilə əlaqə saxlayın.</p>
+      </div>
+    </div>
   </section>
 
-  <!-- Tələbə -->
   <section id="student" hidden>
-    <div class="card">
-      <h2>Yeni müraciət</h2>
-      <p class="muted">Probleminizi öz sözlərinizlə yazın. Hara müraciət edəcəyinizi bilməyə ehtiyac yoxdur: sistem özü müəyyən edəcək.</p>
-      <textarea id="reqText" rows="4" placeholder="Məsələn: Təqaüdüm bu ay gəlmədi, dekanlığa getdim, dedilər mühasibatlığa get..."></textarea>
-      <button id="analyzeBtn">Davam et</button>
-      <div id="analysis" hidden></div>
+    <!-- Ana səhifə -->
+    <div id="vHome" class="home-view">
+      <div class="hero">
+        <h1 id="hello">Salam!</h1>
+        <p class="lead">Probleminizi öz sözlərinizlə yazın. Hara müraciət edəcəyinizi bilməyə ehtiyac yoxdur: sistem özü müəyyən edəcək.</p>
+        <p class="who-line" id="profileLine" hidden></p>
+        <div class="actions">
+          <button class="btn-blue" id="newBtn" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Yeni müraciət</button>
+          <a class="btn-glass" href="#" data-view="mine"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9z"/></svg>Müraciətlərim <span class="badge" id="mineBadge2" hidden>0</span></a>
+        </div>
+        <div class="ask">
+          <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <textarea id="reqText" rows="1" placeholder="Probleminizi və ya sualınızı yazın..." aria-label="Probleminiz və ya sualınız"></textarea>
+          <button id="analyzeBtn" type="button">Göndər</button>
+        </div>
+        <div class="topics" id="topics" aria-label="Tez-tez yazılan mövzular">
+          <button type="button" data-q="Bu ayın təqaüdü hələ karta köçürülməyib, nə vaxt köçəcək?">Təqaüd gecikir</button>
+          <button type="button" data-q="Təhsil aldığıma dair arayış lazımdır, necə ala bilərəm?">Arayış</button>
+          <button type="button" data-q="Yataqxanada yer almaq üçün hansı sənədlər lazımdır?">Yataqxana</button>
+          <button type="button" data-q="İmtahan nəticəm LMS-də görünmür.">İmtahan nəticəsi</button>
+          <button type="button" data-q="LMS parolumu unutmuşam, daxil ola bilmirəm.">LMS parolu</button>
+        </div>
+        <div class="card glass-card" id="analysisCard" hidden><div id="analysis" hidden></div></div>
+        <div class="recent">
+          <div class="recent-head"><span>Son müraciətlərim</span><a href="#" data-view="mine">Hamısı</a></div>
+          <div id="recentList"></div>
+        </div>
+      </div>
+      <aside class="chat" id="chat" hidden aria-label="Lumen AI söhbəti">
+        <header class="chat-head">
+          <div><b>Lumen AI</b><small>BDU-nun rəsmi məlumatları əsasında cavab verir</small></div>
+          <button type="button" class="chat-x" id="chatClose" aria-label="Bağla">×</button>
+        </header>
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <form class="chat-form" id="chatForm">
+          <textarea id="chatText" rows="1" placeholder="Sualınızı yazın..." aria-label="Lumen AI-ya sual"></textarea>
+          <button type="submit">Göndər</button>
+        </form>
+      </aside>
+      <button class="lumen-ai" id="lumenBtn" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 2c1 5 5 9 10 10-5 1-9 5-10 10-1-5-5-9-10-10 5-1 9-5 10-10z"/></svg>Lumen AI</button>
     </div>
-    <div class="card">
-      <h2>Müraciətlərim</h2>
-      <div id="myList"><p class="muted">Yüklənir...</p></div>
+    <!-- Müraciətlərim: izləmə -->
+    <div id="vMine" hidden>
+      <div class="card trk-card">
+        <h2 class="trk-title">Müraciətinizi izləyin</h2>
+        <p class="trk-num" id="trkNum"></p>
+        <div class="picker" id="trkPicker" role="tablist" aria-label="Müraciətlərim"></div>
+        <div id="trkBody">
+          <div class="trk">
+            <ol class="steps" id="trkSteps" aria-label="Müraciətin mərhələləri"></ol>
+            <article class="tdetail" id="trkDetail" aria-live="polite"></article>
+          </div>
+          <p class="trk-upd" id="trkUpd"></p>
+        </div>
+      </div>
+    </div>
+    <!-- Kömək: rəsmi FAQ -->
+    <div id="vHelp" hidden>
+      <div class="card">
+        <h2>Kömək: tez-tez verilən suallar</h2>
+        <p class="muted">Cavablar BDU-nun rəsmi məlumatlarına əsaslanır, hər birinin mənbəyi göstərilib. Sualınızın cavabı yoxdursa, <a href="#" data-view="home">müraciət yazın</a>.</p>
+        <div id="helpList"><p class="muted">Yüklənir...</p></div>
+      </div>
     </div>
   </section>
 
-  <!-- Əməkdaş -->
   <section id="staff" hidden>
     <div class="split">
       <div class="card list-col">
@@ -61,6 +165,12 @@
 
   <!-- Rəhbərlik -->
   <section id="admin" hidden>
+    <div class="split">
+      <div class="card list-col"><h2>Yönləndirilməli müraciətlər</h2>
+        <p class="muted">AI-ın hansı şöbəyə aid olduğunu təyin edə bilmədiyi müraciətlər. Oxuyun və doğru şöbəyə ötürün.</p>
+        <div id="triageList"></div></div>
+      <div class="card detail-col" id="triageDetail"><p class="muted">Müraciət seçin.</p></div>
+    </div>
     <div class="kpis" id="kpis"></div>
     <div class="split">
       <div class="card"><h2>Şöbələr üzrə</h2><div id="byDept"></div></div>
@@ -79,6 +189,6 @@
 
 <div id="toast" role="alert" aria-live="assertive" hidden></div>
 
-<script src="/static/app.js"></script>
+<script src="/static/app.js?v=14"></script>
 </body>
 </html>

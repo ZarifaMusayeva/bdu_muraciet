@@ -1,0 +1,283 @@
+[
+  {
+    "sual": "Təqaüdüm bu ay köçürülməyib, nə etməliyəm?",
+    "cavab": "Əvvəlcə kartınızı və bank bildirişlərini yoxlayın. Hələ də köçürülməyibsə, dekanlığa müraciət edin və hansı ay üçün təqaüd gözlədiyinizi yazın. Dəqiq müddət və məsul şəxs üçün dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "teqaud_odenis",
+    "acar_sozler": [
+      "təqaüd",
+      "teqaud",
+      "köçürülməyib",
+      "gəlməyib",
+      "stipendiya",
+      "стипендия"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Təhsil haqqını ödəmişəm, amma portalda borc görünür. Nə edim?",
+    "cavab": "Ödəniş qəbzini və tarixini saxlayın, onunla birlikdə maliyyə məsələləri üzrə məsul bölməyə müraciət edin. Hansı otağa və ya hansı ünvana müraciət edəcəyinizi dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "teqaud_odenis",
+    "acar_sozler": [
+      "təhsil haqqı",
+      "tehsil haqqi",
+      "borc",
+      "qəbz",
+      "ödəniş",
+      "odenis",
+      "оплата"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Transkript və ya akademik arayışı hardan alım?",
+    "cavab": "Akademik arayışların və digər tələbə sənədlərinin tərtibinə nəzarət Tədrisin təşkili və idarə olunması Mərkəzinin vəzifələrinə daxildir. Hansı bölmədən və neçə günə alınacağını dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "arayis_sened",
+    "acar_sozler": [
+      "transkript",
+      "arayış",
+      "arayis",
+      "akademik arayış",
+      "spravka",
+      "справка"
+    ],
+    "menbe": "BDU saytı: Tədrisin təşkili və idarə olunması Mərkəzi (qismən); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Tələbə biletimi itirmişəm, yenisini necə alım?",
+    "cavab": "İtkini dekanlığa bildirin və yeni bilet üçün müraciət edin. Hansı sənədlərin və şəklin lazım olduğunu dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "arayis_sened",
+    "acar_sozler": [
+      "tələbə bileti",
+      "telebe bileti",
+      "vəsiqə",
+      "itirmişəm",
+      "tələbə kartı",
+      "студенческий"
+    ],
+    "menbe": "BDU saytı: tələbə kartlarının tərtibinə nəzarət Tədrisin təşkili Mərkəzindədir (qismən); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Qiymətimlə razı deyiləm, apelyasiya necə verilir?",
+    "cavab": "Apelyasiya üçün müraciət müddəti məhdud ola bilər, ona görə nəticə elan olunan kimi hərəkət edin. Müddəti və müraciətin qaydasını fakültənizin dekanlığından dəqiqləşdirin.",
+    "kateqoriya": "imtahan_qiymet",
+    "acar_sozler": [
+      "apelyasiya",
+      "qiymət",
+      "qiymet",
+      "imtahan nəticəsi",
+      "səhv yazılıb",
+      "апелляция"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Kəsrim var, yenidən imtahan verməyin vaxtı və qaydası nədir?",
+    "cavab": "Kəsr imtahanlarının vaxtı fakültənin cədvəlinə görə müəyyən olunur. Cədvəli və qeydiyyat qaydasını dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "imtahan_qiymet",
+    "acar_sozler": [
+      "kəsr",
+      "kesr",
+      "yenidən imtahan",
+      "imtahan cədvəli",
+      "sessiya",
+      "пересдача"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Portal parolunu unutmuşam, necə bərpa edim?",
+    "cavab": "Giriş səhifəsində parolu bərpa seçimi varsa, ondan istifadə edin və kodun gəlməsi üçün spam qovluğunu da yoxlayın. Alınmırsa, İnformasiya Texnologiyaları Mərkəzinə müraciət edin.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "parol",
+      "pasword",
+      "portal",
+      "unutmuşam",
+      "bərpa",
+      "пароль"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Universitet e-poçtuma girə bilmirəm, nə edim?",
+    "cavab": "Ünvanı və parolu yenidən yoxlayın, brauzerdə başqa pəncərədən cəhd edin. Problem davam edərsə, İnformasiya Texnologiyaları Mərkəzinə yazın və xəta mətnini əlavə edin.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "e-poçt",
+      "email",
+      "e-poct",
+      "giriş",
+      "giris",
+      "почта"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Kampusda Wi-Fi qoşulmur, nə etməliyəm?",
+    "cavab": "Şəbəkəni cihazdan silib yenidən qoşulmağı yoxlayın. Alınmırsa, İnformasiya Texnologiyaları Mərkəzinə hansı binada olduğunuzu yazın.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "şəbəkə",
+      "qosulmur",
+      "вайфай"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Xəstəlik səbəbindən dərsdən qalmışam, qayıblarım necə nəzərə alınır?",
+    "cavab": "Tibbi arayışı saxlayın və dekanlığa təqdim edin. Müddət və qəbul qaydasını dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "ders_davamiyyet",
+    "acar_sozler": [
+      "qayıb",
+      "qayib",
+      "davamiyyət",
+      "davamiyyet",
+      "xəstəlik",
+      "пропуски"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Yataqxanada yer almaq üçün necə müraciət edim?",
+    "cavab": "Yataqxana idarəsinə müraciət edin və yer üçün tələb olunan sənədləri soruşun. Qəbul tarixləri və şərtlər üçün idarədən dəqiqləşdirin.",
+    "kateqoriya": "yataqxana",
+    "acar_sozler": [
+      "yataqxana",
+      "yataxana",
+      "otaq",
+      "yer",
+      "ordər",
+      "общежитие"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Kitabxanadan oxucu bileti necə alınır?",
+    "cavab": "Elmi Kitabxanaya şəxsiyyət və tələbə sənədi ilə müraciət edin. Tələb olunan sənədlər və iş saatları üçün kitabxanadan dəqiqləşdirin.",
+    "kateqoriya": "kitabxana",
+    "acar_sozler": [
+      "kitabxana",
+      "oxucu bileti",
+      "kitab",
+      "dərslik",
+      "derslik",
+      "библиотека"
+    ],
+    "menbe": "BDU saytı: Elmi Kitabxana (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Mübadilə proqramında iştirak etmək üçün hara müraciət edim?",
+    "cavab": "Mübadilə proqramlarının təşkili Beynəlxalq əlaqələr şöbəsinin əsas istiqamətlərindəndir. Şərtlər, tarixlər və lazımi sənədlər üçün şöbədən dəqiqləşdirin.",
+    "kateqoriya": "beynelxalq",
+    "acar_sozler": [
+      "mübadilə",
+      "mubadile",
+      "erasmus",
+      "xaricdə təhsil",
+      "ikili diplom",
+      "обмен"
+    ],
+    "menbe": "BDU saytı: Beynəlxalq əlaqələr şöbəsi"
+  },
+  {
+    "sual": "Stress və ya imtahan qorxusu üçün psixoloqa necə müraciət edim?",
+    "cavab": "BDU-nun Psixoloji yardım sektoru tələbələrə stress, həyəcan və yuxu kimi məsələlərdə dəstək verir. Müraciət üsulunu və görüş vaxtını sektordan dəqiqləşdirin.",
+    "kateqoriya": "psixoloji_yardim",
+    "acar_sozler": [
+      "stress",
+      "imtahan qorxusu",
+      "psixoloq",
+      "həyəcan",
+      "narahatlıq",
+      "психолог"
+    ],
+    "menbe": "BDU saytı: Psixoloji yardım sektoru"
+  },
+  {
+    "sual": "Elmi konfransa və ya tələbə elmi cəmiyyətinə necə qoşulum?",
+    "cavab": "Elmi fəaliyyətin təşkili və innovasiyalar üzrə mərkəz elmi tədbirlər və qrantlar haqqında məlumat verir, tələbə elmi cəmiyyəti və dərnəklərin fəaliyyətini əlaqələndirir. Tezis müddəti və formatı üçün mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "elm_innovasiya",
+    "acar_sozler": [
+      "konfrans",
+      "tezis",
+      "elmi cəmiyyət",
+      "qrant",
+      "elmi dərnək",
+      "научное общество"
+    ],
+    "menbe": "BDU saytı: Elmi fəaliyyətin təşkili və innovasiyalar Mərkəzi (qismən); ad təsdiqlənməlidir"
+  },
+  {
+    "sual": "Xarici tələbə kimi yaşayış icazəsini necə uzadım?",
+    "cavab": "Əcnəbi tələbələr üçün müvəqqəti yaşayış icazəsinin alınması istiqamətində fəaliyyəti Xarici tələbələrlə iş şöbəsi təşkil edir. Müddət bitməzdən əvvəl şöbəyə yazın və lazımi sənədləri soruşun.",
+    "kateqoriya": "xarici_telebe",
+    "acar_sozler": [
+      "yaşayış icazəsi",
+      "yasayis icazesi",
+      "xarici tələbə",
+      "əcnəbi",
+      "residence permit",
+      "вид на жительство"
+    ],
+    "menbe": "BDU saytı: Xarici tələbələrlə iş şöbəsi"
+  },
+  {
+    "sual": "Könüllü olmaq və ya tələbə təşkilatına qoşulmaq istəyirəm, kimə müraciət edim?",
+    "cavab": "Humanitar məsələlər və gənclər siyasəti şöbəsi tələbə təşkilatları və könüllülük hərəkatı ilə əməkdaşlıq edir. Qoşulma qaydasını şöbədən dəqiqləşdirin.",
+    "kateqoriya": "gencler_siyaseti",
+    "acar_sozler": [
+      "könüllü",
+      "konullu",
+      "tələbə təşkilatı",
+      "gənclər siyasəti",
+      "sosial layihə",
+      "волонтер"
+    ],
+    "menbe": "BDU saytı: Humanitar məsələlər və gənclər siyasəti şöbəsi"
+  },
+  {
+    "sual": "Rəqs ansamblına və ya xora necə qoşulum?",
+    "cavab": "Mədəniyyət-yaradıcılıq Mərkəzində instrumental və rəqs ansamblı, xor, rəsm və dram dərnəyi fəaliyyət göstərir. Seçim vaxtı üçün mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "medeniyyet",
+    "acar_sozler": [
+      "ansambl",
+      "xor",
+      "rəqs",
+      "reqs",
+      "dram dərnəyi",
+      "хор"
+    ],
+    "menbe": "BDU saytı: Mədəniyyət-yaradıcılıq Mərkəzi"
+  },
+  {
+    "sual": "İdman komandasına yazılmaq istəyirəm, necə edim?",
+    "cavab": "İdman-Sağlamlıq Mərkəzində şahmat, voleybol, futbol, basketbol, həndbol və badminton komandaları fəaliyyət göstərir. Seçim vaxtı və məşq cədvəli üçün mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "idman",
+    "acar_sozler": [
+      "idman",
+      "komanda",
+      "futbol",
+      "voleybol",
+      "məşq",
+      "спорт"
+    ],
+    "menbe": "BDU saytı: İdman-Sağlamlıq Mərkəzi"
+  },
+  {
+    "sual": "Hara müraciət edəcəyimi bilmirəm, nə edim?",
+    "cavab": "Məsələni öz sözlərinizlə yazın, sistem sizi uyğun şöbəyə yönləndirəcək. Aydın olmasa, Sənədlər və müraciətlərlə iş şöbəsi ərizə, şikayət və təkliflərə baxır.",
+    "kateqoriya": "diger",
+    "acar_sozler": [
+      "bilmirəm",
+      "kimə yazım",
+      "kömək",
+      "ərizə",
+      "şikayət",
+      "помощь"
+    ],
+    "menbe": "BDU saytı: Sənədlər və müraciətlərlə iş şöbəsi (qismən)"
+  }
+]

@@ -9,7 +9,7 @@ kitabxanada derslik tapa bilmirem,kitabxana,,aşağı
 "futbol komandasina yazilmaq isteyirem, secim ne vaxtdir",idman,,aşağı
 "Salam, hərbi qeydiyyat üçün arayış (spravka) lazımdır, nə qədər vaxta hazır olur?",arayis_sened,,orta
 "universitetde nese problem var, amma ne oldugunu yaza bilmirem",diger,,aşağı
-transkript lazimdi,arayis_sened,,orta
+transkript lazimdi,tehsil_senedleri,,orta
 ikinci ixtisasa kecid ucun muraciet nece edilir,arayis_sened,,orta
 elmi konfransda tezis vermek isteyirem nece edilir,elm_innovasiya,,orta
 "patent almaq ucun ideyam var, kimle gorusum",elm_innovasiya,,orta
@@ -22,8 +22,8 @@ idman zalinin isleme saatlari nedir,idman,,aşağı
 "otaq yoldasim ile problem var, otagi deyismek mumkundur",yataqxana,,orta
 хочу записаться на плавание в бассейн университета,idman,,aşağı
 "Hörmətli rəhbərlik, vəziyyət çox çətindir, xahiş edirəm kömək edin",diger,,orta
-novbeti semestr ucun fenn secimi nece olur,ders_davamiyyet,,orta
-"diplomun surəti və qiymət cədvəli üçün müraciət etmək istəyirəm, hansı sənədləri gətirim?",arayis_sened,,aşağı
+novbeti semestr ucun fenn secimi nece olur,imtahan_qiymet,,orta
+"diplomun surəti və qiymət cədvəli üçün müraciət etmək istəyirəm, hansı sənədləri gətirim?",arayis_sened,tehsil_senedleri,aşağı
 "dekanliga getdim dedi bura gel, bura geldim dedi dekanliga get",diger,,orta
 "yeni il konserti ucun mahni ifa etmek isteyirem, kime yazim",medeniyyet,,aşağı
 "BDU TV-ye videocarx cekilisi ucun gonullu telebe lazimdir, yazilmaq olar?",medeniyyet,,aşağı
@@ -168,7 +168,7 @@ voleybol komandasinda oynamaq olar? qiz komandasi var?,idman,,aşağı
 Arayışda ixtisasımın adı səhv yazılıb düzəltdirmək istəyirəm,arayis_sened,,orta
 Təcili bir sualım var tələbə bileti almaq üçün şəkil lazımdır?,arayis_sened,,aşağı
 Sabah dekanlıqdan arayış götürmək mümkündür?,arayis_sened,,aşağı
-İşə qəbul üçün diplomun təsdiqli surətini günortaya qədər verməsəm vakansiyanı itirəcəm,arayis_sened,,yüksək
+İşə qəbul üçün diplomun təsdiqli surətini günortaya qədər verməsəm vakansiyanı itirəcəm,tehsil_senedleri,,yüksək
 Telebe vesiqemin ustundeki yazi silinib yenisi ile evez etmek isteyirem,arayis_sened,,orta
 Erasmus proqramında iştirak üçün neçə dil bilmək lazımdır?,beynelxalq,,aşağı
 У меня сегодня заканчивается срок подачи документов на обмен а приглашение до сих пор не отправили,beynelxalq,,yüksək

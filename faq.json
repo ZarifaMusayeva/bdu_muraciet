@@ -1,0 +1,529 @@
+[
+  {
+    "sual": "Təhsil haqqını necə ödəyə bilərəm?",
+    "cavab": "Ödəniş onlayn, MilliÖn vasitəsilə edilir: MilliÖn → Ali təhsil → BDU (TK və Digər) → Tələbə kodu seçilir və kod yazılır → təyinat seçilir (təhsil haqqı, kredit borcu və s.) → Təsdiq. Komissiyaya diqqət edin. 1-ci kurs tələbələri yaz semestrinə qədər Hökumət portalı üzərindən FİN kodla ödəyirlər; FİN kodu olmayan əcnəbi tələbələr MilliÖn ilə ödəyir.",
+    "kateqoriya": "teqaud_odenis",
+    "acar_sozler": [
+      "təhsil haqqı",
+      "tehsil haqqi",
+      "ödəniş",
+      "odenis",
+      "milliön",
+      "million",
+      "necə ödəyim",
+      "nece odeyim",
+      "оплата",
+      "telefondan",
+      "tehsil hag",
+      "onlayn"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Maliyyə və ödənişlər (maliyye_ve_odenisler)"
+  },
+  {
+    "sual": "Kredit borcu necə hesablanır və ödənilir?",
+    "cavab": "Kəsri olan tələbə fənnə görə (25%, alt qrup, əlavə qrup və s.) ərizə ilə müraciət edir və yaranan kredit borcunu ödədikdən sonra dərslərdə iştirak edə bilir. Əyani təhsildə illik təhsil haqqı 60-a, qiyabidə 48-ə bölünüb fənnin kreditinə vurulur (25% olduqda həmin məbləğin 25%-i hesablanır). Ödəniş MilliÖn-də \"kredit borcu\" təyinatı ilə edilir.",
+    "kateqoriya": "teqaud_odenis",
+    "acar_sozler": [
+      "kredit borcu",
+      "kredit borc",
+      "kredit ödə",
+      "akademik borc",
+      "25%",
+      "25 faiz",
+      "kredit",
+      "borc",
+      "borcunu"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Maliyyə və ödənişlər (maliyye_ve_odenisler)"
+  },
+  {
+    "sual": "Diplom nə vaxt hazır olur və necə verilir?",
+    "cavab": "Diplom təhsil başa çatdıqdan sonra 10 iş günü ərzində hazırlanır. Elektron diplom və diploma əlavə məzunun EHİS-dəki elektron kabinetində yerləşdirilir; oradan onu lazım olan ünvanlara elektron göndərmək və ya kağız formada çap etmək olar.",
+    "kateqoriya": "tehsil_senedleri",
+    "acar_sozler": [
+      "diplom",
+      "diplomun",
+      "diplom əlavəsi",
+      "diploma əlavə",
+      "ehis",
+      "elektron diplom",
+      "диплом"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Diplom və rəsmi sənədlər (diplom_ve_senedler)"
+  },
+  {
+    "sual": "Transkript və ya akademik arayışı hardan alım?",
+    "cavab": "Akademik arayışların və digər tələbə sənədlərinin tərtibinə nəzarət Tədrisin təşkili və idarə olunması Mərkəzinin vəzifələrinə daxildir. Hansı bölmədən və neçə günə alınacağını dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "tehsil_senedleri",
+    "acar_sozler": [
+      "transkript",
+      "arayış",
+      "arayis",
+      "akademik arayış",
+      "spravka",
+      "справка",
+      "diplom",
+      "rəsmi transkript"
+    ],
+    "menbe": "BDU saytı: Tədrisin təşkili və idarə olunması Mərkəzi (qismən); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Tələbə biletimi itirmişəm, yenisini necə alım?",
+    "cavab": "İtkini dekanlığa bildirin və yeni bilet üçün müraciət edin. Hansı sənədlərin və şəklin lazım olduğunu dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "arayis_sened",
+    "acar_sozler": [
+      "tələbə bileti",
+      "telebe bileti",
+      "vəsiqə",
+      "itirmişəm",
+      "tələbə kartı",
+      "студенческий"
+    ],
+    "menbe": "BDU saytı: tələbə kartlarının tərtibinə nəzarət Tədrisin təşkili Mərkəzindədir (qismən); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Qiymətimlə razı deyiləm, apelyasiya necə verilir?",
+    "cavab": "Apelyasiya üçün müraciət müddəti məhdud ola bilər, ona görə nəticə elan olunan kimi hərəkət edin. Müddəti və müraciətin qaydasını fakültənizin dekanlığından dəqiqləşdirin.",
+    "kateqoriya": "imtahan_qiymet",
+    "acar_sozler": [
+      "apelyasiya",
+      "qiymət",
+      "qiymet",
+      "imtahan nəticəsi",
+      "səhv yazılıb",
+      "апелляция"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Kəsrim var, yenidən imtahan verməyin vaxtı və qaydası nədir?",
+    "cavab": "Kəsr imtahanlarının vaxtı fakültənin cədvəlinə görə müəyyən olunur. Cədvəli və qeydiyyat qaydasını dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "imtahan_qiymet",
+    "acar_sozler": [
+      "kəsr",
+      "kesr",
+      "yenidən imtahan",
+      "imtahan cədvəli",
+      "sessiya",
+      "пересдача"
+    ],
+    "menbe": "yoxlanmayıb"
+  },
+  {
+    "sual": "Portal parolunu unutmuşam, necə bərpa edim?",
+    "cavab": "Giriş səhifəsində parolu bərpa seçimi varsa, ondan istifadə edin və kodun gəlməsi üçün spam qovluğunu da yoxlayın. Alınmırsa, İnformasiya Texnologiyaları Mərkəzinə müraciət edin.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "parol",
+      "pasword",
+      "portal",
+      "unutmuşam",
+      "bərpa",
+      "пароль"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Universitet e-poçtuma girə bilmirəm, nə edim?",
+    "cavab": "Ünvanı və parolu yenidən yoxlayın, brauzerdə başqa pəncərədən cəhd edin. Problem davam edərsə, İnformasiya Texnologiyaları Mərkəzinə yazın və xəta mətnini əlavə edin.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "e-poçt",
+      "email",
+      "e-poct",
+      "giriş",
+      "giris",
+      "почта"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Kampusda Wi-Fi qoşulmur, nə etməliyəm?",
+    "cavab": "Şəbəkəni cihazdan silib yenidən qoşulmağı yoxlayın. Alınmırsa, İnformasiya Texnologiyaları Mərkəzinə hansı binada olduğunuzu yazın.",
+    "kateqoriya": "texniki",
+    "acar_sozler": [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "şəbəkə",
+      "qosulmur",
+      "вайфай"
+    ],
+    "menbe": "BDU saytı: İnformasiya Texnologiyaları Mərkəzi (yalnız ad); prosedur yoxlanmayıb"
+  },
+  {
+    "sual": "Xəstələnmişəm, qayıblar üçün arayışı haradan alım?",
+    "cavab": "Xəstəliklə bağlı tələbə arayışı (forma 095) 5 nömrəli Tələbə poliklinikasından verilir. Poliklinika BDU-nun 3 saylı tədris korpusunun I mərtəbəsindədir; qeydiyyat: 012 538 67 45. İş saatları: I–V günlər 07:00–20:00, şənbə 07:00–14:00. Arayışı dekanlığa necə və hansı müddətdə təqdim etməyi dekanlıqdan dəqiqləşdirin.",
+    "kateqoriya": "ders_davamiyyet",
+    "acar_sozler": [
+      "xəstə",
+      "xeste",
+      "xəstəlik",
+      "xestelik",
+      "arayış",
+      "arayis",
+      "095",
+      "qayıb",
+      "qayib",
+      "spravka",
+      "справка",
+      "poliklinika"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Tələbə poliklinikası (poliklinika)",
+    "elave_kateqoriyalar": [
+      "arayis_sened"
+    ]
+  },
+  {
+    "sual": "Tələbə poliklinikası harada yerləşir və hansı xidmətlər var?",
+    "cavab": "5 nömrəli Tələbə poliklinikası 3 saylı tədris korpusunun I mərtəbəsindədir (qeydiyyat: 012 538 67 45). I–V günlər 07:00–20:00, şənbə 07:00–14:00 işləyir. Terapiya, laboratoriya, oftalmologiya, LOR, kardiologiya, fizioterapiya, nevrologiya, cərrahiyyə və USM kabinetləri var. Xidmət sığorta hesabına ödənişsizdir. Sağlamlıq haqqında arayış (forma 086) 17–18 yaşa qədər pulsuz, 18 yaşdan yuxarı dövlət rüsumu ilə verilir.",
+    "kateqoriya": "diger",
+    "acar_sozler": [
+      "poliklinika",
+      "həkim",
+      "hekim",
+      "tibb",
+      "sağlamlıq arayışı",
+      "saglamliq arayisi",
+      "086",
+      "analiz",
+      "поликлиника"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Tələbə poliklinikası (poliklinika)",
+    "elave_kateqoriyalar": [
+      "ders_davamiyyet",
+      "arayis_sened"
+    ]
+  },
+  {
+    "sual": "Yataqxanaya necə yerləşə bilərəm, hansı sənədlər lazımdır?",
+    "cavab": "Yataqxanada qalmaq istəyən tələbə müəyyən olunmuş müddətdə müraciət etməlidir: müraciətlərə avqustun sonu – sentyabrın əvvəlində baxılır. Üstünlük şəhid və Vətən müharibəsi iştirakçılarının ailə üzvlərinə, əlilliyi olan, valideyn himayəsindən məhrum, məcburi köçkün və sosial həssas ailələrin övladlarına verilir. Sənədlər: şəxsiyyət vəsiqəsinin surəti, tələbə biletinin (və ya statusu təsdiq edən sənədin) surəti, sosial durumu təsdiq edən sənəd, ərizə, sağlamlıq haqqında arayış. Nəticə tələbəyə rəsmi bildirilir.",
+    "kateqoriya": "yataqxana",
+    "acar_sozler": [
+      "yataqxana",
+      "yataxana",
+      "yer almaq",
+      "yerləşmək",
+      "yerlesmek",
+      "sənədlər",
+      "senedler",
+      "ordər",
+      "общежитие"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Yataqxana (yataqxana)",
+    "elave_kateqoriyalar": [
+      "arayis_sened"
+    ]
+  },
+  {
+    "sual": "Yataqxananın aylıq haqqı nə qədərdir?",
+    "cavab": "Azərbaycan Respublikasının vətəndaşları üçün yataqxanada yaşayışın aylıq haqqı 75 AZN-dir.",
+    "kateqoriya": "yataqxana",
+    "acar_sozler": [
+      "yataqxana haqqı",
+      "yataqxana haqqi",
+      "ne qeder",
+      "nə qədər",
+      "aylıq",
+      "ayliq",
+      "qiymət",
+      "75"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Yataqxana (yataqxana)"
+  },
+  {
+    "sual": "Kitabxanadan oxucu kartı necə alınır?",
+    "cavab": "Elmi Kitabxanaya üzv olarkən şəxsiyyət vəsiqəsi və tələbə bileti təqdim olunur, bunun əsasında vahid oxucu kartoçkası açılır. \"Ruslan\" sistemində qeydiyyatdan sonra kitabları tələbə kartı ilə götürüb qaytarmaq olur.",
+    "kateqoriya": "kitabxana",
+    "acar_sozler": [
+      "oxucu bileti",
+      "oxucu kartı",
+      "oxucu karti",
+      "kitabxana kartı",
+      "üzv",
+      "kitab götürmək",
+      "библиотека"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Elmi Kitabxana (kitabxana)",
+    "elave_kateqoriyalar": [
+      "teqaud_odenis"
+    ]
+  },
+  {
+    "sual": "Kitabxananın oxu zalları saat neçədə işləyir?",
+    "cavab": "Elmi Kitabxananın oxu zalları həftəiçi hər gün 08:30-dan 19:00-a kimi işləyir.",
+    "kateqoriya": "kitabxana",
+    "acar_sozler": [
+      "oxu zalı",
+      "oxu zali",
+      "iş saatı",
+      "is saati",
+      "saat",
+      "açıqdır",
+      "aciqdir",
+      "neçədə",
+      "oxu zal",
+      "bazar"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Elmi Kitabxana (kitabxana)"
+  },
+  {
+    "sual": "Elektron kataloqa və elektron kitablara necə daxil olum?",
+    "cavab": "bsu.edu.az → Elmi Kitabxana → Elektron kataloq / Elektron kitabxana → Elektron kitablar ardıcıllığı ilə.",
+    "kateqoriya": "kitabxana",
+    "acar_sozler": [
+      "elektron kataloq",
+      "elektron kitab",
+      "elektron kitabxana",
+      "pdf",
+      "onlayn kitab",
+      "каталог",
+      "электрон",
+      "книг"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Elmi Kitabxana (kitabxana)"
+  },
+  {
+    "sual": "Mübadilə proqramına necə qoşula bilərəm?",
+    "cavab": "Tərəfdaş universitetlərin müsabiqə elanları BDU-nun rəsmi saytında dərc olunur və tələbələr elandakı şərtlərlə müraciət edir. Qəbul seçilmiş universitetin qaydaları ilə aparılır; əksər hallarda transkript və dil sertifikatı tələb olunur. BDU 150-dən çox xarici universitetlə əməkdaşlıq edir.",
+    "kateqoriya": "beynelxalq",
+    "acar_sozler": [
+      "mübadilə",
+      "mubadile",
+      "erasmus",
+      "xaricdə təhsil",
+      "xaricde tehsil",
+      "tərəfdaş",
+      "обмен",
+      "xaricdə",
+      "xaricde",
+      "yay təcrübə",
+      "yay tecrube",
+      "universitet"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Beynəlxalq əməkdaşlıq və mübadilə (beynelxalq_emekdasliq_mubadile_tecrube)",
+    "elave_kateqoriyalar": [
+      "karyera",
+      "imtahan_qiymet"
+    ]
+  },
+  {
+    "sual": "BDU-da ikili diplom proqramı varmı?",
+    "cavab": "Bəli. Hazırda 9 universitetlə müxtəlif ixtisas və ixtisaslaşmalar üzrə 9 ikili diplom (double degree) proqramı mövcuddur.",
+    "kateqoriya": "beynelxalq",
+    "acar_sozler": [
+      "ikili diplom",
+      "double degree",
+      "birgə diplom"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Beynəlxalq əməkdaşlıq və mübadilə (beynelxalq_emekdasliq_mubadile_tecrube)"
+  },
+  {
+    "sual": "Psixoloqa necə yazıla bilərəm?",
+    "cavab": "Qeydiyyat Psixoloji Yardım Sektorunun əlaqə nömrəsi ilə aparılır: +994 70 304 24 48, e-poçt: pys@bsu.edu.az (həftəiçi 08:30–17:00). Müraciətdən sonra sizinlə əlaqə saxlanılıb görüş vaxtı təyin olunur. Xidmət tələbələr üçün ödənişsizdir, bir görüş 45–60 dəqiqə çəkir.",
+    "kateqoriya": "psixoloji_yardim",
+    "acar_sozler": [
+      "psixoloq",
+      "psixoloji",
+      "yazılmaq",
+      "yazilmaq",
+      "qəbul",
+      "görüş",
+      "stress",
+      "stres",
+      "психолог",
+      "psixolog",
+      "randevu",
+      "əlaqə",
+      "elaqe"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Psixoloji Yardım Sektoru (psixoloji_destek)"
+  },
+  {
+    "sual": "Psixoloqa müraciət məxfidirmi, qiymətlərimə təsir edirmi?",
+    "cavab": "Bəli, görüşlər peşə etikası və məxfilik prinsiplərinə uyğun keçirilir; qanunla müəyyən olunmuş istisnalardan başqa məlumat üçüncü şəxslərlə paylaşılmır. Müraciət təhsilinizə, qiymətlərinizə və statusunuza heç bir təsir göstərmir. Müraciət üçün ciddi problem yaşamaq şərt deyil.",
+    "kateqoriya": "psixoloji_yardim",
+    "acar_sozler": [
+      "məxfi",
+      "mexfi",
+      "utanıram",
+      "qiymətlərimə",
+      "təsir",
+      "gizli"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Psixoloji Yardım Sektoru (psixoloji_destek)"
+  },
+  {
+    "sual": "Karyera mərkəzi hansı xidmətləri göstərir (CV, müsahibə, təcrübə)?",
+    "cavab": "Karyera və məzunlarla iş Mərkəzi 1-ci kursdan bütün tələbələrə və məzunlara ödənişsiz xidmət göstərir: fərdi və qrup karyera konsultasiyası, CV hazırlığı, müsahibəyə hazırlıq və sınaq müsahibələri, təcrübə (internship) proqramlarına yönləndirmə, vakansiyalar, karyera festivalları, təlim və master-klasslar. Konsultasiya 30–45 dəqiqə çəkir, onlayn və ya əyani ola bilər.",
+    "kateqoriya": "karyera",
+    "acar_sozler": [
+      "karyera",
+      "cv",
+      "rezüme",
+      "müsahibə",
+      "musahibe",
+      "vakansiya",
+      "staj",
+      "internship",
+      "iş tapmaq",
+      "резюме",
+      "ваканс",
+      "müsahib",
+      "musahib",
+      "muhsahib"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Karyera və məzunlarla iş Mərkəzi (karyera_ve_mezunlar)"
+  },
+  {
+    "sual": "Məzun olduqdan sonra məzunlar şəbəkəsinə necə qoşulum?",
+    "cavab": "Karyera və məzunlarla iş Mərkəzinin saytındakı Məzun Portalında qeydiyyatdan keçmək və ya BDU Məzunlar Şəbəkəsinin WhatsApp icmasına qoşulmaq olar. Məzunlar da konsultasiya, vakansiya və tədbirlərdən istifadə edə bilir.",
+    "kateqoriya": "karyera",
+    "acar_sozler": [
+      "məzun",
+      "mezun",
+      "məzunlar şəbəkəsi",
+      "mezunlar",
+      "alumni"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Karyera və məzunlarla iş Mərkəzi (karyera_ve_mezunlar)",
+    "elave_kateqoriyalar": [
+      "diger"
+    ]
+  },
+  {
+    "sual": "Təcrübə (internship) proqramına necə müraciət edim, nə qədər çəkir?",
+    "cavab": "Təcrübə proqramlarının elanları, şərtləri və tələb olunan sənədlər BDU-nun rəsmi saytında dərc olunur; müraciət elandakı müddətdə edilir. Proqramın müddəti 2 həftədən 1 aya qədərdir. Karyera və məzunlarla iş Mərkəzi də təcrübə imkanlarına yönləndirir.",
+    "kateqoriya": "karyera",
+    "acar_sozler": [
+      "təcrübə proqram",
+      "tecrube proqram",
+      "internship",
+      "staj",
+      "praktika",
+      "təcrübə",
+      "tecrube"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Beynəlxalq əməkdaşlıq və təcrübə; Karyera Mərkəzi (beynelxalq_emekdasliq_mubadile_tecrube, karyera_ve_mezunlar)",
+    "elave_kateqoriyalar": [
+      "beynelxalq",
+      "imtahan_qiymet"
+    ]
+  },
+  {
+    "sual": "Könüllü olmaq və ya tələbə təşkilatına qoşulmaq istəyirəm.",
+    "cavab": "BDU-da Tələbə Gənclər Təşkilatı, \"BDU könüllüləri\", Tələbə Həmkarlar İttifaqı Komitəsi, Tələbə Elmi Cəmiyyəti, \"Yeni\" klub və BDU İƏT Modeli Klubu fəaliyyət göstərir. \"BDU könüllüləri\"nin nəzdində musiqi, mütaliə, innovasiya, hüquq, xarici dil, intellektual oyunlar və s. klubları var. Qoşulma qaydasını Humanitar məsələlər və gənclər siyasəti şöbəsindən dəqiqləşdirin.",
+    "kateqoriya": "gencler_siyaseti",
+    "acar_sozler": [
+      "könüllü",
+      "konullu",
+      "tələbə təşkilatı",
+      "telebe teskilati",
+      "klub",
+      "debat",
+      "natiqlik",
+      "волонтер"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Tələbə həyatı (telebe_heyati)"
+  },
+  {
+    "sual": "Rəqs ansamblına, xora və ya teatr dərnəyinə necə qoşulum?",
+    "cavab": "Mədəniyyət-yaradıcılıq Mərkəzində instrumental və rəqs ansamblı, xor, rəsm, dram və teatr dərnəyi fəaliyyət göstərir; mərkəz festival, müsabiqə və sərgilər də təşkil edir. Seçim vaxtını mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "medeniyyet",
+    "acar_sozler": [
+      "ansambl",
+      "xor",
+      "rəqs",
+      "reqs",
+      "teatr",
+      "dram",
+      "rəsm",
+      "хор"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Tələbə həyatı: Mədəniyyət-yaradıcılıq Mərkəzi (telebe_heyati)"
+  },
+  {
+    "sual": "İdman komandasına necə yazılım?",
+    "cavab": "İdman-Sağlamlıq Mərkəzində tələbə və əməkdaşlardan ibarət şahmat, voleybol, futbol, basketbol, həndbol, badminton və digər komandalar var; komandaları ixtisaslı məşqçilər hazırlayır və BDU-nu respublika turnirlərində təmsil edir. Seçim vaxtı və məşq cədvəlini mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "idman",
+    "acar_sozler": [
+      "idman",
+      "komanda",
+      "futbol",
+      "voleybol",
+      "basketbol",
+      "şahmat",
+      "məşq",
+      "спорт"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Tələbə həyatı: İdman-Sağlamlıq Mərkəzi (telebe_heyati)"
+  },
+  {
+    "sual": "Elmi konfransa və ya tələbə elmi cəmiyyətinə necə qoşulum?",
+    "cavab": "Elmi fəaliyyətin təşkili və innovasiyalar üzrə mərkəz elmi tədbirlər və qrantlar haqqında məlumat verir, tələbə elmi cəmiyyəti və dərnəklərin fəaliyyətini əlaqələndirir. Tezis müddəti və formatı üçün mərkəzdən dəqiqləşdirin.",
+    "kateqoriya": "elm_innovasiya",
+    "acar_sozler": [
+      "konfrans",
+      "tezis",
+      "elmi cəmiyyət",
+      "qrant",
+      "elmi dərnək",
+      "научное общество"
+    ],
+    "menbe": "BDU saytı: Elmi fəaliyyətin təşkili və innovasiyalar Mərkəzi (qismən); ad təsdiqlənməlidir"
+  },
+  {
+    "sual": "Xarici tələbə kimi yaşayış icazəsini necə uzadım?",
+    "cavab": "Əcnəbi tələbələr üçün müvəqqəti yaşayış icazəsinin alınması istiqamətində fəaliyyəti Xarici tələbələrlə iş şöbəsi təşkil edir. Müddət bitməzdən əvvəl şöbəyə yazın və lazımi sənədləri soruşun.",
+    "kateqoriya": "xarici_telebe",
+    "acar_sozler": [
+      "yaşayış icazəsi",
+      "yasayis icazesi",
+      "xarici tələbə",
+      "əcnəbi",
+      "residence permit",
+      "вид на жительство"
+    ],
+    "menbe": "BDU saytı: Xarici tələbələrlə iş şöbəsi"
+  },
+  {
+    "sual": "1-ci kurs kimi BDU-da qeydiyyatdan necə keçim?",
+    "cavab": "Bakalavriata qəbul olunanlar portal.edu.az-da qeydiyyatdan keçir, kabinetdə \"Ali və orta ixtisas təhsili müəssisələrinə təhsilalan qeydiyyatı\" xidmətini seçib məlumatları təsdiqləyir və sənədləri əlavə edir. Dövlət sifarişi ilə qəbul olanların sənəd əlavə etməsinə ehtiyac yoxdur (valideyn himayəsindən məhrum tələbələr istisna). Qeydiyyatdan keçməyən və təsdiq almayan abituriyentlər tələbə sırasına qəbul edilmir.",
+    "kateqoriya": "tehsil_senedleri",
+    "acar_sozler": [
+      "portal.edu.az",
+      "1-ci kurs",
+      "birinci kurs",
+      "qəbul olunmuşam",
+      "qebul olunmusam",
+      "təhsilalan qeydiyyatı",
+      "qəbul olandan",
+      "qebul olandan",
+      "təslim",
+      "teslim",
+      "1 kurs",
+      "şəkil",
+      "sekil",
+      "sertifikat"
+    ],
+    "menbe": "BDU rəsmi məlumatı: Qəbul və qeydiyyat (qebul_ve_qeydiyyat)",
+    "elave_kateqoriyalar": [
+      "diger",
+      "arayis_sened"
+    ]
+  },
+  {
+    "sual": "Hara müraciət edəcəyimi bilmirəm, nə edim?",
+    "cavab": "Məsələni öz sözlərinizlə yazın, sistem sizi uyğun şöbəyə yönləndirəcək. Aydın olmasa, Sənədlər və müraciətlərlə iş şöbəsi ərizə, şikayət və təkliflərə baxır.",
+    "kateqoriya": "diger",
+    "acar_sozler": [
+      "bilmirəm",
+      "kimə yazım",
+      "kömək",
+      "ərizə",
+      "şikayət",
+      "помощь"
+    ],
+    "menbe": "BDU saytı: Sənədlər və müraciətlərlə iş şöbəsi (qismən)"
+  }
+]

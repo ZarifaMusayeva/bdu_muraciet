@@ -1,0 +1,151 @@
+lms_id,ad,soyad,fakulte,ixtisas,tehsil_seviyyesi,tehsil_formasi,tedris_dili,odenis_formasi,bsu_email,sexsi_email,kurs_texmini
+S00001,Orxan,Rüstəmov,Sosial elmlər və psixologiya,Sosial iş,Bakalavriat,Əyani,Azərbaycan,Ödənişli,orxan.rustemov99@bsu.edu.az,orxanrustemov433@outlook.com,4
+S00002,Nəzrin,Qədirova,Kimya,Kimya,Bakalavriat,Əyani,Rus,Ödənişli,nezrin.qedirova69@bsu.edu.az,nezrinqedirova389@outlook.com,2
+S00003,Sevinc,Nəbiyeva,Tarix,Qafqazşünaslıq,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,sevinc.nebiyeva77@bsu.edu.az,sevincnebiyeva258@gmail.com,4
+S00004,Samir,Qədirov,Biologiya,Biotexnologiya,Bakalavriat,Əyani,İngilis,Ödənişli,samir.qedirov87@bsu.edu.az,samirqedirov434@mail.ru,4
+S00005,Əli,Quliyev,Tətbiqi riyaziyyat və kibernetika,Data analitikası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,eli.quliyev55@bsu.edu.az,eliquliyev434@yandex.ru,4
+S00006,Xəyal,Qurbanov,İnformasiya və sənəd menecmenti,Arxiv işi,Bakalavriat,Qiyabi,Azərbaycan,Dövlət sifarişli,xeyal.qurbanov29@bsu.edu.az,xeyalqurbanov195@outlook.com,2
+S00007,Emil,Novruzov,Kimya,Neft kimyası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,emil.novruzov43@bsu.edu.az,emilnovruzov136@outlook.com,4
+S00008,Yusif,Rəhimov,Filologiya,Rus dili və ədəbiyyatı,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,yusif.rehimov64@bsu.edu.az,yusifrehimov575@gmail.com,4
+S00009,Fuad,Qurbanov,Şərqşünaslıq,Regionşünaslıq (Yaxın Şərq),Bakalavriat,Əyani,Azərbaycan,Ödənişli,fuad.qurbanov38@bsu.edu.az,fuadqurbanov25@mail.ru,4
+S00010,Kamran,Aslanov,Coğrafiya,Turizm işinin təşkili,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,kamran.aslanov25@bsu.edu.az,kamranaslanov738@outlook.com,2
+S00011,Sənan,Talıbov,Sosial elmlər və psixologiya,Sosial iş,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,senan.talibov28@bsu.edu.az,senantalibov26@gmail.com,4
+S00012,Fərid,Səlimov,Sosial elmlər və psixologiya,Sosial iş,Bakalavriat,Əyani,Rus,Dövlət sifarişli,ferid.selimov91@bsu.edu.az,feridselimov284@yandex.ru,1
+S00013,Aslan,Xəlilov,Filologiya,Azərbaycan dili və ədəbiyyatı,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,aslan.xelilov59@bsu.edu.az,aslanxelilov345@yandex.ru,4
+S00014,Xədicə,Salmanova,Kimya,Kimya,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,xedice.salmanova89@bsu.edu.az,xedicesalmanova157@mail.ru,4
+S00015,Ülviyyə,Mustafayeva,Fizika,Nüvə fizikası,Bakalavriat,Əyani,İngilis,Ödənişli,ulviyye.mustafayeva76@bsu.edu.az,ulviyyemustafayeva989@outlook.com,4
+S00016,Həsən,Ağayev,Kimya,Kimya müəllimliyi,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,hesen.agayev98@bsu.edu.az,hesenagayev250@outlook.com,
+S00017,İsmayıl,Kərimov,Şərqşünaslıq,Regionşünaslıq (Yaxın Şərq),Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,ismayil.kerimov83@bsu.edu.az,ismayilkerimov292@yandex.ru,3
+S00018,Zərifə,Nəbiyeva,Jurnalistika,Jurnalistika,Magistratura,Qiyabi,Azərbaycan,Ödənişli,zerife.nebiyeva30@bsu.edu.az,zerifenebiyeva246@mail.ru,
+S00019,Babək,Süleymanov,Beynəlxalq münasibətlər və iqtisadiyyat,Beynəlxalq münasibətlər,Magistratura,Əyani,Rus,Ödənişli,babek.suleymanov65@bsu.edu.az,babeksuleymanov753@outlook.com,
+S00020,Arzu,Cəfərova,Mexanika-riyaziyyat,Aktuar riyaziyyat,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,arzu.ceferova62@bsu.edu.az,arzuceferova56@mail.ru,2
+S00021,Aytac,Əliyeva,Beynəlxalq münasibətlər və iqtisadiyyat,İqtisadiyyat,Bakalavriat,Əyani,İngilis,Ödənişli,aytac.eliyeva18@bsu.edu.az,aytaceliyeva283@yandex.ru,3
+S00022,Xədicə,Mustafayeva,Filologiya,Azərbaycan dili və ədəbiyyatı,Bakalavriat,Əyani,Rus,Ödənişli,xedice.mustafayeva28@bsu.edu.az,xedicemustafayeva420@mail.ru,4
+S00023,Emil,Talıbov,Tətbiqi riyaziyyat və kibernetika,Data analitikası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,emil.talibov89@bsu.edu.az,emiltalibov700@mail.ru,3
+S00024,Şəhla,Zeynalova,Biologiya,Biologiya,Magistratura,Əyani,Azərbaycan,Ödənişli,shehla.zeynalova87@bsu.edu.az,shehlazeynalova822@outlook.com,
+S00025,Nicat,Talıbov,Sosial elmlər və psixologiya,Sosiologiya,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nicat.talibov21@bsu.edu.az,nicattalibov810@yandex.ru,3
+S00026,Nəzrin,Vəliyeva,Tətbiqi riyaziyyat və kibernetika,Data analitikası,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,nezrin.veliyeva88@bsu.edu.az,nezrinveliyeva418@outlook.com,2
+S00027,Cavid,Aslanov,Sosial elmlər və psixologiya,Sosial iş,Bakalavriat,Əyani,Azərbaycan,Ödənişli,cavid.aslanov24@bsu.edu.az,cavidaslanov677@gmail.com,3
+S00028,Cəmilə,Abdullayeva,Fizika,Fizika,Bakalavriat,Əyani,Rus,Ödənişli,cemile.abdullayeva26@bsu.edu.az,cemileabdullayeva282@outlook.com,4
+S00029,Könül,İsmayılova,Coğrafiya,Turizm işinin təşkili,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,konul.ismayilova64@bsu.edu.az,konulismayilova889@gmail.com,4
+S00030,Babək,Qurbanov,Tarix,Qafqazşünaslıq,Bakalavriat,Qiyabi,Rus,Ödənişli,babek.qurbanov53@bsu.edu.az,babekqurbanov162@outlook.com,4
+S00031,Könül,Rüstəmova,Coğrafiya,Coğrafiya,Magistratura,Əyani,Azərbaycan,Ödənişli,konul.rustemova10@bsu.edu.az,konulrustemova510@yandex.ru,
+S00032,Zülfiyyə,Məlikova,Biologiya,Biotexnologiya,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,zulfiyye.melikova53@bsu.edu.az,zulfiyyemelikova227@outlook.com,1
+S00033,Murad,Kərimov,Jurnalistika,Jurnalistika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,murad.kerimov88@bsu.edu.az,muradkerimov609@yandex.ru,3
+S00034,Emil,Fərzəliyev,Jurnalistika,Beynəlxalq jurnalistika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,emil.ferzeliyev26@bsu.edu.az,emilferzeliyev610@gmail.com,4
+S00035,Şahin,Orucov,İnformasiya və sənəd menecmenti,Kitabxanaçılıq və informasiya,Bakalavriat,Əyani,İngilis,Ödənişli,shahin.orucov66@bsu.edu.az,shahinorucov626@outlook.com,3
+S00036,Süleyman,Əhmədov,Coğrafiya,Coğrafiya,Bakalavriat,Əyani,Rus,Dövlət sifarişli,suleyman.ehmedov63@bsu.edu.az,suleymanehmedov55@yandex.ru,3
+S00037,Nəzrin,Əliyeva,Jurnalistika,Jurnalistika,Bakalavriat,Qiyabi,İngilis,Ödənişli,nezrin.eliyeva28@bsu.edu.az,nezrineliyeva299@yandex.ru,4
+S00038,İlkin,Nəsirov,Fizika,Fizika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,ilkin.nesirov68@bsu.edu.az,ilkinnesirov38@outlook.com,1
+S00039,Kəmalə,Süleymanova,Tətbiqi riyaziyyat və kibernetika,İqtisadi kibernetika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,kemale.suleymanova94@bsu.edu.az,kemalesuleymanova303@outlook.com,3
+S00040,Orxan,Rəhimov,Biologiya,Biologiya,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,orxan.rehimov24@bsu.edu.az,orxanrehimov27@mail.ru,
+S00041,Xəyal,Cəfərov,Hüquq,Hüquqşünaslıq,Bakalavriat,Əyani,Azərbaycan,Ödənişli,xeyal.ceferov88@bsu.edu.az,xeyalceferov906@gmail.com,4
+S00042,Sevinc,Qurbanova,Kimya,Neft kimyası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,sevinc.qurbanova80@bsu.edu.az,sevincqurbanova282@mail.ru,3
+S00043,Ömər,Xəlilov,Fizika,Fizika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,omer.xelilov75@bsu.edu.az,omerxelilov576@gmail.com,4
+S00044,Anar,Orucov,Fizika,Fizika müəllimliyi,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,anar.orucov56@bsu.edu.az,anarorucov783@yandex.ru,4
+S00045,Elnur,İsmayılov,Beynəlxalq münasibətlər və iqtisadiyyat,Menecment,Bakalavriat,Əyani,İngilis,Ödənişli,elnur.ismayilov85@bsu.edu.az,elnurismayilov345@yandex.ru,4
+S00046,Tofiq,Nəsirov,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Azərbaycan,Ödənişli,tofiq.nesirov94@bsu.edu.az,tofiqnesirov490@yandex.ru,2
+S00047,Sənan,Talıbov,Filologiya,Rus dili və ədəbiyyatı,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,senan.talibov42@bsu.edu.az,senantalibov766@yandex.ru,3
+S00048,Kamran,Xəlilov,Şərqşünaslıq,Regionşünaslıq (Yaxın Şərq),Bakalavriat,Əyani,İngilis,Ödənişli,kamran.xelilov14@bsu.edu.az,kamranxelilov857@yandex.ru,3
+S00049,Vüsal,Mirzəyev,Tarix,Tarix müəllimliyi,Magistratura,Qiyabi,Azərbaycan,Ödənişli,vusal.mirzeyev67@bsu.edu.az,vusalmirzeyev772@outlook.com,
+S00050,Aydan,Talıbova,Coğrafiya,Coğrafiya,Bakalavriat,Əyani,Azərbaycan,Ödənişli,aydan.talibova82@bsu.edu.az,aydantalibova115@gmail.com,1
+S00051,Vüsalə,Məhərrəmova,Tarix,Tarix müəllimliyi,Magistratura,Əyani,Rus,Ödənişli,vusale.meherremova27@bsu.edu.az,vusalemeherremova785@yandex.ru,
+S00052,Əli,Məmmədov,Mexanika-riyaziyyat,Aktuar riyaziyyat,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,eli.memmedov86@bsu.edu.az,elimemmedov689@gmail.com,4
+S00053,Məmməd,Vəliyev,İnformasiya və sənəd menecmenti,Kitabxanaçılıq və informasiya,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,memmed.veliyev69@bsu.edu.az,memmedveliyev937@gmail.com,1
+S00054,Aytən,Aslanova,Sosial elmlər və psixologiya,Sosiologiya,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,ayten.aslanova58@bsu.edu.az,aytenaslanova478@outlook.com,4
+S00055,Elvin,Qurbanov,İnformasiya və sənəd menecmenti,Arxiv işi,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,elvin.qurbanov31@bsu.edu.az,elvinqurbanov144@yandex.ru,1
+S00056,Dəniz,Hüseynova,Hüquq,Beynəlxalq hüquq,Magistratura,Əyani,Rus,Ödənişli,deniz.huseynova55@bsu.edu.az,denizhuseynova274@yandex.ru,
+S00057,Əli,Qasımov,Şərqşünaslıq,Tərcümə (Fars dili),Magistratura,Əyani,Azərbaycan,Ödənişli,eli.qasimov60@bsu.edu.az,eliqasimov952@gmail.com,
+S00058,Şahin,Aslanov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Magistratura,Qiyabi,Rus,Ödənişli,shahin.aslanov44@bsu.edu.az,shahinaslanov158@yandex.ru,
+S00059,Zeynəb,Məmmədova,Fizika,Fizika,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,zeyneb.memmedova31@bsu.edu.az,zeynebmemmedova446@outlook.com,4
+S00060,Nəzrin,Bayramova,Tətbiqi riyaziyyat və kibernetika,İnformatika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nezrin.bayramova85@bsu.edu.az,nezrinbayramova559@mail.ru,3
+S00061,Aytən,Quliyeva,Tətbiqi riyaziyyat və kibernetika,İqtisadi kibernetika,Bakalavriat,Əyani,Rus,Dövlət sifarişli,ayten.quliyeva38@bsu.edu.az,aytenquliyeva523@mail.ru,4
+S00062,Fuad,Şükürov,Hüquq,Hüquqşünaslıq,Bakalavriat,Əyani,Rus,Dövlət sifarişli,fuad.shukurov52@bsu.edu.az,fuadshukurov574@yandex.ru,3
+S00063,Zaur,Quliyev,Jurnalistika,Beynəlxalq jurnalistika,Bakalavriat,Əyani,İngilis,Ödənişli,zaur.quliyev88@bsu.edu.az,zaurquliyev605@gmail.com,1
+S00064,Həsən,Bəşirov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Bakalavriat,Əyani,Azərbaycan,Ödənişli,hesen.beshirov38@bsu.edu.az,hesenbeshirov300@gmail.com,4
+S00065,Nuranə,Salmanova,Kimya,Kimya,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,nurane.salmanova82@bsu.edu.az,nuranesalmanova360@outlook.com,2
+S00066,Tərlan,Nəbiyev,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,terlan.nebiyev37@bsu.edu.az,terlannebiyev992@yandex.ru,1
+S00067,Vüsal,Qasımov,Kimya,Kimya müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,vusal.qasimov19@bsu.edu.az,vusalqasimov136@mail.ru,3
+S00068,Lalə,Əhmədova,Sosial elmlər və psixologiya,Psixologiya,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,lale.ehmedova85@bsu.edu.az,laleehmedova748@yandex.ru,4
+S00069,Rövşən,Talıbov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Bakalavriat,Əyani,Azərbaycan,Ödənişli,rovshen.talibov43@bsu.edu.az,rovshentalibov221@gmail.com,3
+S00070,İsmayıl,Ağayev,Coğrafiya,Turizm işinin təşkili,Bakalavriat,Əyani,Azərbaycan,Ödənişli,ismayil.agayev76@bsu.edu.az,ismayilagayev802@outlook.com,2
+S00071,Nigar,Orucova,İnformasiya və sənəd menecmenti,Arxiv işi,Magistratura,Əyani,Azərbaycan,Ödənişli,nigar.orucova38@bsu.edu.az,nigarorucova330@mail.ru,
+S00072,Xədicə,Cəfərova,Tarix,Tarix,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,xedice.ceferova39@bsu.edu.az,xediceceferova555@outlook.com,3
+S00073,Məmməd,Xəlilov,Biologiya,Biologiya,Bakalavriat,Əyani,Rus,Ödənişli,memmed.xelilov19@bsu.edu.az,memmedxelilov967@mail.ru,4
+S00074,Anar,Şükürov,Mexanika-riyaziyyat,Riyaziyyat,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,anar.shukurov38@bsu.edu.az,anarshukurov134@mail.ru,
+S00075,Anar,Məhərrəmov,Tətbiqi riyaziyyat və kibernetika,İqtisadi kibernetika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,anar.meherremov59@bsu.edu.az,anarmeherremov141@yandex.ru,3
+S00076,Orxan,Ağayev,Şərqşünaslıq,Regionşünaslıq (Yaxın Şərq),Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,orxan.agayev32@bsu.edu.az,orxanagayev243@outlook.com,4
+S00077,Orxan,Səlimov,Biologiya,Biologiya müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,orxan.selimov27@bsu.edu.az,orxanselimov162@yandex.ru,4
+S00078,Ömər,Novruzov,Biologiya,Biologiya,Bakalavriat,Əyani,İngilis,Ödənişli,omer.novruzov41@bsu.edu.az,omernovruzov710@gmail.com,4
+S00079,Zülfiyyə,Vəliyeva,Beynəlxalq münasibətlər və iqtisadiyyat,Dünya iqtisadiyyatı,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,zulfiyye.veliyeva13@bsu.edu.az,zulfiyyeveliyeva442@mail.ru,4
+S00080,Nərmin,Hüseynova,Jurnalistika,Beynəlxalq jurnalistika,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,nermin.huseynova21@bsu.edu.az,nerminhuseynova658@yandex.ru,4
+S00081,Nuranə,Xəlilova,Filologiya,Azərbaycan dili və ədəbiyyatı,Bakalavriat,Əyani,Rus,Ödənişli,nurane.xelilova31@bsu.edu.az,nuranexelilova996@mail.ru,3
+S00082,Kəmalə,Səlimova,Jurnalistika,Beynəlxalq jurnalistika,Magistratura,Əyani,Rus,Ödənişli,kemale.selimova83@bsu.edu.az,kemaleselimova624@yandex.ru,
+S00083,Şahin,Şükürov,Coğrafiya,Coğrafiya,Bakalavriat,Əyani,Azərbaycan,Ödənişli,shahin.shukurov75@bsu.edu.az,shahinshukurov811@mail.ru,2
+S00084,Dəniz,Zeynalova,Şərqşünaslıq,Tərcümə (Fars dili),Bakalavriat,Əyani,İngilis,Ödənişli,deniz.zeynalova37@bsu.edu.az,denizzeynalova878@mail.ru,2
+S00085,Aytən,Səfərova,Jurnalistika,Beynəlxalq jurnalistika,Bakalavriat,Əyani,Rus,Ödənişli,ayten.seferova45@bsu.edu.az,aytenseferova268@outlook.com,1
+S00086,Tofiq,Məhərrəmov,Coğrafiya,Coğrafiya,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,tofiq.meherremov49@bsu.edu.az,tofiqmeherremov431@outlook.com,4
+S00087,Könül,Hüseynova,Fizika,Fizika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,konul.huseynova21@bsu.edu.az,konulhuseynova133@yandex.ru,4
+S00088,Lalə,Əhmədova,Kimya,Kimya,Bakalavriat,Əyani,İngilis,Ödənişli,lale.ehmedova61@bsu.edu.az,laleehmedova20@mail.ru,2
+S00089,Kamran,Məmmədov,Beynəlxalq münasibətlər və iqtisadiyyat,Beynəlxalq münasibətlər,Bakalavriat,Əyani,Azərbaycan,Ödənişli,kamran.memmedov46@bsu.edu.az,kamranmemmedov117@gmail.com,4
+S00090,Əli,Əliyev,Sosial elmlər və psixologiya,Sosiologiya,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,eli.eliyev64@bsu.edu.az,elieliyev757@gmail.com,2
+S00091,Vüsalə,Rüstəmova,Filologiya,Azərbaycan dili və ədəbiyyatı,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,vusale.rustemova62@bsu.edu.az,vusalerustemova452@gmail.com,2
+S00092,Seymur,Səfərov,Filologiya,Rus dili və ədəbiyyatı,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,seymur.seferov67@bsu.edu.az,seymurseferov91@yandex.ru,2
+S00093,Pərviz,Mirzəyev,Şərqşünaslıq,Tərcümə (Fars dili),Bakalavriat,Əyani,İngilis,Ödənişli,perviz.mirzeyev62@bsu.edu.az,pervizmirzeyev110@outlook.com,4
+S00094,Aysel,Səlimova,Sosial elmlər və psixologiya,Sosial iş,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,aysel.selimova27@bsu.edu.az,ayselselimova423@outlook.com,1
+S00095,Röya,Məhərrəmova,Hüquq,Hüquqşünaslıq,Bakalavriat,Qiyabi,Rus,Ödənişli,roya.meherremova55@bsu.edu.az,royameherremova834@yandex.ru,4
+S00096,Əli,Babayev,Biologiya,Biologiya,Bakalavriat,Qiyabi,Azərbaycan,Dövlət sifarişli,eli.babayev52@bsu.edu.az,elibabayev478@mail.ru,4
+S00097,Hüseyn,Qasımov,Coğrafiya,Coğrafiya müəllimliyi,Bakalavriat,Əyani,Rus,Dövlət sifarişli,huseyn.qasimov40@bsu.edu.az,huseynqasimov927@mail.ru,4
+S00098,Tərlan,Gözəlov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Bakalavriat,Qiyabi,İngilis,Dövlət sifarişli,terlan.gozelov32@bsu.edu.az,terlangozelov814@outlook.com,1
+S00099,Tofiq,Həsənov,Sosial elmlər və psixologiya,Sosiologiya,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,tofiq.hesenov11@bsu.edu.az,tofiqhesenov567@mail.ru,2
+S00100,Nurlan,Yusifov,Filologiya,Azərbaycan dili və ədəbiyyatı müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nurlan.yusifov52@bsu.edu.az,nurlanyusifov632@outlook.com,4
+S00101,Pərvanə,Səfərova,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Azərbaycan,Ödənişli,pervane.seferova93@bsu.edu.az,pervaneseferova794@mail.ru,4
+S00102,Xəyal,Qasımov,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Rus,Ödənişli,xeyal.qasimov43@bsu.edu.az,xeyalqasimov593@mail.ru,3
+S00103,Xəyal,Qasımov,Beynəlxalq münasibətlər və iqtisadiyyat,İqtisadiyyat,Magistratura,Əyani,İngilis,Ödənişli,xeyal.qasimov27@bsu.edu.az,xeyalqasimov645@gmail.com,
+S00104,Nurlan,Xəlilov,Tətbiqi riyaziyyat və kibernetika,İnformatika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nurlan.xelilov70@bsu.edu.az,nurlanxelilov924@gmail.com,2
+S00105,Seymur,Bayramov,Tarix,Tarix müəllimliyi,Magistratura,Qiyabi,Azərbaycan,Ödənişli,seymur.bayramov98@bsu.edu.az,seymurbayramov824@outlook.com,
+S00106,Türkan,Qədirova,Tarix,Tarix,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,turkan.qedirova21@bsu.edu.az,turkanqedirova844@mail.ru,2
+S00107,Pərvanə,Əliyeva,Kimya,Neft kimyası,Magistratura,Əyani,Azərbaycan,Ödənişli,pervane.eliyeva11@bsu.edu.az,pervaneeliyeva755@gmail.com,
+S00108,Cəmilə,İsmayılova,Tətbiqi riyaziyyat və kibernetika,İqtisadi kibernetika,Magistratura,Qiyabi,Azərbaycan,Dövlət sifarişli,cemile.ismayilova18@bsu.edu.az,cemileismayilova392@mail.ru,
+S00109,Seymur,Ağayev,Mexanika-riyaziyyat,Riyaziyyat,Bakalavriat,Qiyabi,İngilis,Dövlət sifarişli,seymur.agayev71@bsu.edu.az,seymuragayev381@outlook.com,4
+S00110,Ülviyyə,Kərimova,Filologiya,Azərbaycan dili və ədəbiyyatı müəllimliyi,Bakalavriat,Əyani,Rus,Dövlət sifarişli,ulviyye.kerimova36@bsu.edu.az,ulviyyekerimova430@outlook.com,1
+S00111,Seymur,Əliyev,İnformasiya və sənəd menecmenti,Arxiv işi,Magistratura,Əyani,İngilis,Ödənişli,seymur.eliyev43@bsu.edu.az,seymureliyev370@outlook.com,
+S00112,İlkin,Yusifov,Tarix,Tarix müəllimliyi,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,ilkin.yusifov33@bsu.edu.az,ilkinyusifov875@gmail.com,3
+S00113,Kamran,Babayev,Şərqşünaslıq,Tərcümə (Fars dili),Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,kamran.babayev44@bsu.edu.az,kamranbabayev562@yandex.ru,4
+S00114,Dəniz,Xəlilova,Coğrafiya,Coğrafiya,Bakalavriat,Qiyabi,Azərbaycan,Ödənişli,deniz.xelilova62@bsu.edu.az,denizxelilova904@yandex.ru,2
+S00115,Könül,Mustafayeva,Fizika,Nüvə fizikası,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,konul.mustafayeva66@bsu.edu.az,konulmustafayeva745@gmail.com,
+S00116,Fidan,Bəşirova,Jurnalistika,Jurnalistika,Bakalavriat,Əyani,Azərbaycan,Ödənişli,fidan.beshirova80@bsu.edu.az,fidanbeshirova534@gmail.com,2
+S00117,Məryəm,Əliyeva,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Azərbaycan,Ödənişli,meryem.eliyeva66@bsu.edu.az,meryemeliyeva751@mail.ru,1
+S00118,Vüsalə,Rüstəmova,Tarix,Tarix müəllimliyi,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,vusale.rustemova77@bsu.edu.az,vusalerustemova700@yandex.ru,
+S00119,Aynur,İsmayılova,İnformasiya və sənəd menecmenti,Arxiv işi,Magistratura,Qiyabi,İngilis,Dövlət sifarişli,aynur.ismayilova57@bsu.edu.az,aynurismayilova814@gmail.com,
+S00120,Yusif,Qurbanov,Sosial elmlər və psixologiya,Fəlsəfə,Magistratura,Əyani,Azərbaycan,Dövlət sifarişli,yusif.qurbanov51@bsu.edu.az,yusifqurbanov624@mail.ru,
+S00121,Cavid,Ağayev,Coğrafiya,Coğrafiya müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,cavid.agayev32@bsu.edu.az,cavidagayev500@gmail.com,3
+S00122,İlahə,Həsənova,Mexanika-riyaziyyat,Aktuar riyaziyyat,Bakalavriat,Qiyabi,Rus,Ödənişli,ilahe.hesenova43@bsu.edu.az,ilahehesenova88@yandex.ru,1
+S00123,Vüsal,Xəlilov,İnformasiya və sənəd menecmenti,Kitabxanaçılıq və informasiya,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,vusal.xelilov24@bsu.edu.az,vusalxelilov758@gmail.com,1
+S00124,Aytac,Nəsirova,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,aytac.nesirova47@bsu.edu.az,aytacnesirova889@yandex.ru,3
+S00125,Banu,Orucova,Tarix,Tarix müəllimliyi,Magistratura,Əyani,İngilis,Ödənişli,banu.orucova21@bsu.edu.az,banuorucova748@yandex.ru,
+S00126,Sənan,Səlimov,Kimya,Kimya,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,senan.selimov26@bsu.edu.az,senanselimov190@gmail.com,4
+S00127,Səidə,Əhmədova,İnformasiya və sənəd menecmenti,Arxiv işi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,seide.ehmedova50@bsu.edu.az,seideehmedova404@gmail.com,4
+S00128,Lalə,Talıbova,Tarix,Arxeologiya,Bakalavriat,Qiyabi,Azərbaycan,Dövlət sifarişli,lale.talibova67@bsu.edu.az,laletalibova26@mail.ru,4
+S00129,Cəmilə,Yusifova,Fizika,Fizika,Bakalavriat,Əyani,Rus,Ödənişli,cemile.yusifova26@bsu.edu.az,cemileyusifova984@mail.ru,4
+S00130,Zərifə,Aslanova,Fizika,Nüvə fizikası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,zerife.aslanova46@bsu.edu.az,zrfmsyv@gmail.com,3
+S00131,İlahə,Salmanova,Biologiya,Biologiya,Magistratura,Əyani,Azərbaycan,Ödənişli,ilahe.salmanova10@bsu.edu.az,ilahesalmanova122@gmail.com,
+S00132,Lalə,Gözəlova,Coğrafiya,Coğrafiya müəllimliyi,Bakalavriat,Əyani,Rus,Ödənişli,lale.gozelova62@bsu.edu.az,lalegozelova951@gmail.com,4
+S00133,Türkan,Aslanova,Mexanika-riyaziyyat,Aktuar riyaziyyat,Bakalavriat,Əyani,Rus,Ödənişli,turkan.aslanova74@bsu.edu.az,turkanaslanova158@mail.ru,3
+S00134,Sənan,Həsənov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Magistratura,Qiyabi,İngilis,Ödənişli,senan.hesenov89@bsu.edu.az,senanhesenov574@gmail.com,
+S00135,Nigar,Əhmədova,Sosial elmlər və psixologiya,Fəlsəfə,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nigar.ehmedova82@bsu.edu.az,nigarehmedova135@gmail.com,4
+S00136,Günel,Quliyeva,Tarix,Tarix müəllimliyi,Magistratura,Əyani,Azərbaycan,Ödənişli,gunel.quliyeva89@bsu.edu.az,gunelquliyeva250@mail.ru,
+S00137,Tofiq,Aslanov,Fizika,Fizika müəllimliyi,Magistratura,Qiyabi,Azərbaycan,Ödənişli,tofiq.aslanov78@bsu.edu.az,tofiqaslanov299@yandex.ru,
+S00138,Sevinc,Talıbova,Kimya,Neft kimyası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,sevinc.talibova59@bsu.edu.az,sevinctalibova864@outlook.com,2
+S00139,Nəzrin,Kərimova,Filologiya,Rus dili və ədəbiyyatı,Bakalavriat,Əyani,İngilis,Ödənişli,nezrin.kerimova57@bsu.edu.az,nezrinkerimova116@yandex.ru,1
+S00140,Şahin,Bəşirov,İnformasiya və sənəd menecmenti,Kitabxanaçılıq və informasiya,Bakalavriat,Əyani,Azərbaycan,Ödənişli,shahin.beshirov46@bsu.edu.az,shahinbeshirov497@gmail.com,4
+S00141,Elvin,Nəbiyev,Fizika,Fizika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,elvin.nebiyev61@bsu.edu.az,elvinnebiyev488@outlook.com,2
+S00142,İsmayıl,Səfərov,Tarix,Tarix,Bakalavriat,Əyani,İngilis,Dövlət sifarişli,ismayil.seferov77@bsu.edu.az,ismayilseferov107@yandex.ru,1
+S00143,Vüsal,Kərimov,Kimya,Neft kimyası,Bakalavriat,Əyani,Azərbaycan,Ödənişli,vusal.kerimov60@bsu.edu.az,vusalkerimov183@yandex.ru,4
+S00144,Nərmin,Əliyeva,Hüquq,Beynəlxalq hüquq,Bakalavriat,Əyani,Rus,Dövlət sifarişli,nermin.eliyeva52@bsu.edu.az,nermineliyeva699@outlook.com,2
+S00145,Zeynəb,Səfərova,Coğrafiya,Coğrafiya,Magistratura,Əyani,Azərbaycan,Ödənişli,zeyneb.seferova53@bsu.edu.az,zeynebseferova807@gmail.com,
+S00146,Nəzrin,Həsənova,Tətbiqi riyaziyyat və kibernetika,İnformatika müəllimliyi,Magistratura,Əyani,İngilis,Dövlət sifarişli,nezrin.hesenova51@bsu.edu.az,nezrinhesenova857@mail.ru,
+S00147,Rəhman,Bayramov,Filologiya,Rus dili və ədəbiyyatı,Bakalavriat,Əyani,Azərbaycan,Ödənişli,rehman.bayramov21@bsu.edu.az,rehmanbayramov643@outlook.com,2
+S00148,Vüsal,Rəhimov,Tətbiqi riyaziyyat və kibernetika,Kompüter elmləri,Bakalavriat,Əyani,Azərbaycan,Dövlət sifarişli,vusal.rehimov40@bsu.edu.az,vusalrehimov739@yandex.ru,3
+S00149,Nigar,Məlikova,Fizika,Fizika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,nigar.melikova38@bsu.edu.az,nigarmelikova908@outlook.com,3
+S00150,Tərlan,Məlikov,Fizika,Fizika müəllimliyi,Bakalavriat,Əyani,Azərbaycan,Ödənişli,terlan.melikov47@bsu.edu.az,terlanmelikov245@gmail.com,2
