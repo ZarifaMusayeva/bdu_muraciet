@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU · Tələbə müraciətləri</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">BDU · Tələbə müraciətləri</div>
+  <div id="who"></div>
+</header>
+
+<main>
+  <!-- Giriş -->
+  <section id="login" class="card narrow">
+    <h2>Sistemə giriş</h2>
+    <label>İstifadəçi adı <input id="lu" autocomplete="username"></label>
+    <label>Parol <input id="lp" type="password" autocomplete="current-password"></label>
+    <button id="loginBtn">Daxil ol</button>
+    <p class="err" id="loginErr"></p>
+    <details class="hint"><summary>Demo hesablar (parol: 1234)</summary>
+      <code>telebe</code> tələbə · <code>maliyye</code> Maliyyə şöbəsi · <code>dekanliq</code> Dekanlıq ·
+      <code>tedris</code> Tədris şöbəsi · <code>qebul</code> Ümumi qəbul · <code>admin</code> rəhbərlik
+    </details>
+  </section>
+
+  <!-- Tələbə -->
+  <section id="student" hidden>
+    <div class="card">
+      <h2>Yeni müraciət</h2>
+      <p class="muted">Probleminizi öz sözlərinizlə yazın. Hara müraciət edəcəyinizi bilməyə ehtiyac yoxdur: sistem özü müəyyən edəcək.</p>
+      <textarea id="reqText" rows="4" placeholder="Məsələn: Təqaüdüm bu ay gəlmədi, dekanlığa getdim, dedilər mühasibatlığa get..."></textarea>
+      <button id="analyzeBtn">Davam et</button>
+      <div id="analysis" hidden></div>
+    </div>
+    <div class="card">
+      <h2>Müraciətlərim</h2>
+      <div id="myList"></div>
+    </div>
+  </section>
+
+  <!-- Əməkdaş -->
+  <section id="staff" hidden>
+    <div class="split">
+      <div class="card list-col">
+        <div class="row">
+          <h2 id="inboxTitle">Daxil olan müraciətlər</h2>
+          <select id="statusFilter">
+            <option value="">Hamısı</option>
+            <option>Yönləndirildi</option><option>İcrada</option><option>Cavablandı</option><option>Bağlandı</option>
+          </select>
+        </div>
+        <div id="inbox"></div>
+      </div>
+      <div class="card detail-col" id="detail"><p class="muted">Müraciət seçin.</p></div>
+    </div>
+  </section>
+
+  <!-- Rəhbərlik -->
+  <section id="admin" hidden>
+    <div class="kpis" id="kpis"></div>
+    <div class="split">
+      <div class="card"><h2>Şöbələr üzrə</h2><div id="byDept"></div></div>
+      <div class="card"><h2>Kateqoriyalar üzrə</h2><div id="byCat"></div></div>
+    </div>
+    <div class="card"><h2>Gecikən müraciətlər</h2><div id="overdue"></div></div>
+    <div class="split">
+      <div class="card list-col"><h2>Bütün müraciətlər</h2><div id="allList"></div></div>
+      <div class="card detail-col" id="adminDetail"><p class="muted">Müraciət seçin.</p></div>
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
