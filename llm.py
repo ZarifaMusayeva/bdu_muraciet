@@ -24,6 +24,7 @@ CATEGORIES = {
     "texniki": "Tələbə portalı, SMS sistemi, e-poçt, parol, Wi-Fi, Moodle, kompüter",
     "beynelxalq": "Mübadilə, Erasmus, xaricdə təhsil, viza, xarici tələbə məsələləri",
     "psixoloji_yardim": "Stress, imtahan qorxusu, narahatlıq, psixoloji dəstək (məxfi)",
+    "elm_innovasiya": "Elmi iş, konfrans və tezis, tələbə elmi cəmiyyəti, qrant, elmi məqalə, patent, startap, doktorantura",
     "diger": "Digər və ya aydın deyil",
 }
 
@@ -36,9 +37,9 @@ KEYWORDS = {
     "kitabxana": ["kitabxana", "kitab", "dərslik", "derslik", "oxucu bileti", "elektron kitabxana", "cərimə", "qaytarmaq", "oxu zalı", "jurnal", "məqalə", "pdf", "книга", "библиотека"],
     "texniki": ["portal", "sms", "parol", "şifrə", "sifre", "wifi", "wi-fi", "e-poçt", "пароль", "email", "moodle", "kod gəlmir", "sıfırlama", "sayt açılmır", "office"],
     "beynelxalq": ["erasmus", "mübadilə", "mubadile", "xaricdə təhsil", "viza", "виза", "ikili diplom", "xarici tələbə", "yaşayış icazəsi", "dəstək məktubu", "yay məktəbi", "ingilis dili sertifikatı", "kreditlərin tanınması", "обмен"],
-    "psixoloji_yardim": ["stress", "stres", "imtahan qorxusu", "narahatlıq", "psixoloq", "psixoloji", "yata bilmirəm", "motivasiya", "tək hiss", "həyəcan", "konsentrasiya", "məxfi", "психолог"],
+    "psixoloji_yardim": ["yaşamaq istəmirəm", "yasamaq istemirem", "özümə zərər", "ozume zerer", "stress", "stres", "imtahan qorxusu", "narahatlıq", "psixoloq", "psixoloji", "yata bilmirəm", "motivasiya", "tək hiss", "həyəcan", "konsentrasiya", "məxfi", "психолог"],
+    "elm_innovasiya": ["elmi iş", "elmi konfrans", "konfrans", "tezis", "tələbə elmi cəmiyyəti", "elmi dərnək", "qrant", "elmi məqalə", "scopus", "web of science", "patent", "doktorantura", "inkubasiya", "gənc alimlər şurası", "innovasiya", "startap", "tədqiqat", "tedqiqat", "elmi rəhbər"],
 }
-URGENT = ["təcili", "tecili", "bu gün", "sabah", "son gün", "gecikir", "cərimə", "xaric", "kəsilib", "gəlmədi"]
 
 ANALYZE_PROMPT = """Sən Bakı Dövlət Universitetinin tələbə müraciətləri sisteminin köməkçisisən.
 Tələbənin müraciətini oxu və YALNIZ JSON qaytar:
@@ -51,7 +52,7 @@ Tələbənin müraciətini oxu və YALNIZ JSON qaytar:
 }}
 Kateqoriyaların təsviri:
 {desc}
-Qaydalar: müraciət bir neçə dildə və ya səhvlərlə yazıla bilər. "yüksək" prioritet: son tarix, pul itkisi, xaric olunma riski.
+Qaydalar: müraciət bir neçə dildə və ya səhvlərlə yazıla bilər. "yüksək" prioritet: təhlükəsizlik (qaz iyi, yanğın, elektrik, zorakılıq, özünə zərər), son tarix (sabah, bu gün), pul itkisi (təqaüd gəlməyib, ödəniş görünmür), imtahan/xaric olunma riski. "aşağı": sadəcə məlumat sualı (necə alınır, varmı, saat neçədə).
 missing_info-nu yalnız həqiqətən vacib olanda soruş (məsələn: hansı ayın təqaüdü, hansı fənnin imtahanı).
 Tələbə sistemə daxil olub: onun adı, fakültəsi, kursu, tələbə bileti və əlaqə məlumatları artıq məlumdur.
 Bunları və heç bir şəxsi məlumatı (FIN, telefon, kart, tələbə bileti nömrəsi) HEÇ VAXT soruşma.
@@ -151,6 +152,35 @@ def _parse_json(text):
         return None
 
 
+# ---------------- Prioritet qaydaları ----------------
+_FOLD = str.maketrans("əışçğöüİ", "eiscgoui")
+
+def _fold(s):
+    return s.lower().translate(_FOLD)
+
+# Təhlükəsizlik: AI nə desə də həmişə "yüksək"
+SAFETY = ["qaz iyi", "qaz gelir", "yangin", "tustu", "elektrik vurur", "naqil", "su basib", "partla",
+          "yaralan", "tehluke", "doyul", "zorak", "ozume zerer", "yasamaq istemirem", "intihar",
+          "запах газа", "пожар"]
+URGENT = ["tecili", "son tarix", "son gun", "sabah", "bu gun", "gecikir", "xaric olun", "xaric edil", "kesil", "odenilmeyib", "kesr",
+          "buraxilmamis", "apelyasiya", "borc", "odemisem", "qebz", "gelmeyib", "gelmedi", "kocurulmeyib",
+          "silindi", "dondu", "gec qalmis", "yasayis icaze", "не пришла", "срочно", "завтра"]
+LOW = ["nece alinir", "varmi", "var mi", "olar?", "olarmi", "mumkundur", "harda", "haradan", "ne qeder",
+       "nece vaxta", "saat", "uzv olmaq", "qosul", "melumat", "nece muraciet edilir", "nece yukleyim"]
+
+def is_safety(text):
+    t = _fold(text)
+    return any(k in t for k in SAFETY)
+
+def rule_priority(text):
+    t = _fold(text)
+    if is_safety(text) or any(k in t for k in URGENT):
+        return "yüksək"
+    if any(k in t for k in LOW) or len(t.split()) <= 1:
+        return "aşağı"
+    return "orta"
+
+
 # ---------------- Açar söz qaydaları (ehtiyat) ----------------
 def keyword_analyze(text):
     t = text.lower()
@@ -159,7 +189,7 @@ def keyword_analyze(text):
     found = scores[best] > 0
     return {
         "category": best if found else "diger",
-        "priority": "yüksək" if any(u in t for u in URGENT) else "orta",
+        "priority": rule_priority(text),
         "summary": "Siz bu müraciəti göndərmək istəyirsiniz: " + (text[:160] + ("..." if len(text) > 160 else "")),
         "missing_info": "",
         "confidence": 0.7 if found else 0.3,
@@ -177,7 +207,9 @@ def analyze(text):
     if not data:
         return keyword_analyze(text)
     cat = data.get("category") if data.get("category") in CATEGORIES else "diger"
-    prio = data.get("priority") if data.get("priority") in ("aşağı", "orta", "yüksək") else "orta"
+    prio = data.get("priority") if data.get("priority") in ("aşağı", "orta", "yüksək") else rule_priority(text)
+    if is_safety(text):  # təhlükəsizlik halında AI-ya etibar etmirik
+        prio = "yüksək"
     try:
         conf = max(0.0, min(1.0, float(data.get("confidence", 0.5))))
     except (TypeError, ValueError):
