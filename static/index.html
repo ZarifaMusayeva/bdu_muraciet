@@ -14,8 +14,8 @@
     if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     document.documentElement.dataset.theme = t; })();
 </script>
-<link rel="stylesheet" href="/static/fonts.css?v=24">
-<link rel="stylesheet" href="/static/style.css?v=24">
+<link rel="stylesheet" href="/static/fonts.css?v=25">
+<link rel="stylesheet" href="/static/style.css?v=25">
 </head>
 <body data-mode="login">
 <header class="top" id="top" hidden>
@@ -104,11 +104,11 @@
           <button id="analyzeBtn" type="button">Göndər</button>
         </div>
         <div class="topics" id="topics" aria-label="Tez-tez yazılan mövzular">
-          <button type="button" data-q="Bu ayın təqaüdü hələ karta köçürülməyib, nə vaxt köçəcək?">Təqaüd gecikir</button>
-          <button type="button" data-q="Təhsil aldığıma dair arayış lazımdır, necə ala bilərəm?">Arayış</button>
-          <button type="button" data-q="Yataqxanada yer almaq üçün hansı sənədlər lazımdır?">Yataqxana</button>
-          <button type="button" data-q="İmtahan nəticəm LMS-də görünmür.">İmtahan nəticəsi</button>
-          <button type="button" data-q="LMS parolumu unutmuşam, daxil ola bilmirəm.">LMS parolu</button>
+          <button type="button" data-q="Bu ayın təqaüdü hələ karta köçürülməyib, nə vaxt köçəcək?" data-q-en="This month's scholarship has not been paid to my card yet. When will it arrive?" data-q-ru="Стипендия за этот месяц ещё не пришла на карту. Когда её перечислят?">Təqaüd gecikir</button>
+          <button type="button" data-q="Təhsil aldığıma dair arayış lazımdır, necə ala bilərəm?" data-q-en="I need a certificate of enrollment. How can I get it?" data-q-ru="Мне нужна справка о том, что я учусь. Как её получить?">Arayış</button>
+          <button type="button" data-q="Yataqxanada yer almaq üçün hansı sənədlər lazımdır?" data-q-en="Which documents do I need to get a place in the dormitory?" data-q-ru="Какие документы нужны, чтобы получить место в общежитии?">Yataqxana</button>
+          <button type="button" data-q="İmtahan nəticəm LMS-də görünmür." data-q-en="My exam result is not showing in LMS." data-q-ru="Мой результат экзамена не отображается в LMS.">İmtahan nəticəsi</button>
+          <button type="button" data-q="LMS parolumu unutmuşam, daxil ola bilmirəm." data-q-en="I forgot my LMS password and cannot log in." data-q-ru="Я забыл пароль от LMS и не могу войти.">LMS parolu</button>
         </div>
         <div class="card glass-card" id="analysisCard" hidden><div id="analysis" hidden></div></div>
         <div class="recent">
@@ -194,7 +194,7 @@
 
 <div id="toast" role="alert" aria-live="assertive" hidden></div>
 
-<script src="/static/i18n.js?v=24"></script>
-  <script src="/static/app.js?v=24"></script>
+<script src="/static/i18n.js?v=25"></script>
+  <script src="/static/app.js?v=25"></script>
 </body>
 </html>
