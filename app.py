@@ -1084,6 +1084,9 @@ def analyze(body: AnalyzeIn, user=Depends(need("student")), x_lang: str = Header
     text = body.text.strip()
     if len(text) < 5:
         raise HTTPException(400, "Müraciət çox qısadır")
+    if llm.is_offtopic(text):
+        # Universitetlə əlaqəsiz mətn: təhlil edilmir, müraciət yaradıla bilmir (analysis_id verilmir)
+        return {"offtopic": True, "message": OFFTOPIC[llm.norm_lang(x_lang)]}
     rate_limit(f"analyze:{user['id']}", ANALYZE_PER_MIN)
     res = llm.analyze(text, llm.norm_lang(x_lang), use_ai=ai_allowed(user["id"]))
     con = db()
@@ -2344,6 +2347,7 @@ def categories(user=Depends(current_user)):
 @app.get("/api/ai-status")
 def ai_status():
     return {"mode": llm.AI_MODE, "gemini": bool(llm.GEMINI_KEY) and llm.cloud_allowed(),
+            "gemini_keys": len(llm.GEMINI_KEYS),
             "openrouter": bool(llm.OPENROUTER_KEY) and llm.cloud_allowed(),
             "ollama": llm.OLLAMA_MODEL if llm.AI_MODE in ("local", "hybrid") else None}
 
