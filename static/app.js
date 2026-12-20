@@ -367,7 +367,9 @@ $("topics").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-q]");
   if (!b) return;
   const t = $("reqText");
-  t.value = b.dataset.q; t.dispatchEvent(new Event("input")); t.focus(); t.setSelectionRange(t.value.length, t.value.length);
+  const lang = document.documentElement.lang || "az";
+  t.value = (lang === "en" && b.dataset.qEn) || (lang === "ru" && b.dataset.qRu) || b.dataset.q;
+  t.dispatchEvent(new Event("input")); t.focus(); t.setSelectionRange(t.value.length, t.value.length);
 });
 $("reqText").addEventListener("input", (e) => { e.target.style.height = "auto"; e.target.style.height = Math.min(e.target.scrollHeight, 220) + "px"; });
 $("newBtn").onclick = () => { $("reqText").focus(); $("reqText").scrollIntoView({ behavior: "smooth", block: "center" }); };
@@ -511,9 +513,15 @@ async function analyze(text) {
   renderLoading(text);
   try {
     const a = await api("/api/requests/analyze", "POST", { text });
+    if (a.offtopic) { renderOffTopic({ answer: a.message }); btn.disabled = false; btn.textContent = "Davam et"; return; }
     PENDING = { text, ...a };
     renderAnalysis();
-  } catch (e) { $("analysis").hidden = true; toast(e.message); }
+  } catch (e) {
+    // Təhlil alınmasa (məs. dəqiqəlik limit), təhlükə xəbərdarlığı yenə də ekranda qalır
+    if (EMERG) { $("analysisCard").hidden = false; $("analysis").hidden = false; $("analysis").innerHTML = emergencyHtml(EMERG); }
+    else $("analysis").hidden = true;
+    toast(e.message);
+  }
   btn.disabled = false; btn.textContent = "Davam et";
 }
 
@@ -1231,7 +1239,7 @@ function renderDemoAccounts(dom, pw) {
 // ---------- Həyati təhlükə: 112 ----------
 let EMERG = null;
 function emergencyHtml(e) {
-  return `<div class="emergency" role="alert"><b>Həyati təhlükə varsa, indi <a href="tel:112">112</a>-yə zəng edin.</b>
+  return `<div class="emergency" role="alert"><b>Həyati təhlükə varsa, indi 112-yə zəng edin.</b>
     <span>${esc(e.message)}</span><a class="call" href="tel:112">112-yə zəng et</a>
     <small>Müraciətiniz də yüksək prioritetlə aidiyyəti şöbəyə göndəriləcək, amma şöbə təcili xidmət deyil.</small></div>`;
 }
