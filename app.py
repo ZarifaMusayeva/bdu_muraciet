@@ -2355,6 +2355,12 @@ app.mount("/static", StaticFiles(directory=os.path.join(os.path.dirname(__file__
 APP_VERSION = "v24"
 
 
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon():
+    from fastapi.responses import FileResponse
+    return FileResponse(os.path.join(os.path.dirname(__file__), "static", "assets", "favicon-32.png"), media_type="image/png")
+
+
 @app.get("/")
 def index():
     # brauzer köhnə səhifəni yaddaşdan göstərməsin
