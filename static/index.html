@@ -5,8 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BDU · Lumen: tələbə müraciətləri</title>
 <meta name="theme-color" content="#0a1f5c">
-<link rel="stylesheet" href="/static/fonts.css?v=14">
-<link rel="stylesheet" href="/static/style.css?v=14">
+<script>
+  // Rejim səhifə çəkilməzdən əvvəl qoyulur (ağ "parıltı" olmasın): seçim yoxdursa, sistemin rejimi
+  (function () { var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t; })();
+</script>
+<link rel="stylesheet" href="/static/fonts.css?v=24">
+<link rel="stylesheet" href="/static/style.css?v=24">
 </head>
 <body data-mode="login">
 <header class="top" id="top" hidden>
@@ -22,23 +28,21 @@
 <main>
   <!-- Giriş: kampus fotosu, emblem, şüşə sahələr -->
   <section id="login" class="login-page">
+    <select class="lang lang-sel login-lang" aria-label="Dil / Language"><option value="az">AZ</option><option value="en">EN</option><option value="ru">RU</option></select>
     <div class="login-box">
       <img class="seal-big" src="/static/assets/seal_big.png" alt="Bakı Dövlət Universiteti emblemi">
       <p class="tagline"><span class="lamp" aria-hidden="true"></span>Lumen · tələbə müraciətləri</p>
       <div id="loginPane">
                 <label for="lu">Login</label>
-        <div class="field"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><input id="lu" autocomplete="username" placeholder="E-poçt və ya istifadəçi adı"></div>
+        <div class="field"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><input id="lu" autocomplete="username" placeholder="E-poçt"></div>
         <label for="lp">Parol</label>
         <div class="field"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><input id="lp" type="password" autocomplete="current-password" placeholder="Şifrə"></div>
         <button id="loginBtn" class="btn-white">Daxil ol</button>
         <p class="err" id="loginErr" role="alert"></p>
         <p class="switch"><a href="#" id="toReset">Parolu unutmusunuz?</a></p>
         <p class="switch">Tələbəsiniz və hesabınız yoxdur? <a href="#" id="toReg">Qeydiyyatdan keçin</a></p>
-        <details class="hint"><summary>Şöbə və demo hesabları (parol: 1234)</summary>
-          Tələbə: <code>telebe</code>. Şöbələr: <code>maliyye</code>, <code>dekanliq</code>, <code>tedris</code>, <code>psixoloq</code>,
-          <code>it</code>, <code>yataqxana</code>, <code>kitabxana</code>, <code>beynelxalq</code>, <code>xarici</code>, <code>elm</code>,
-          <code>gencler</code>, <code>medeniyyet</code>, <code>idman</code>, <code>senedler</code>, <code>karyera</code>, <code>hemkarlar</code>. Admin (Sənədlər və Müraciətlərlə iş şöbəsi): <code>admin</code>.
-          Mock LMS tələbəsi kimi qeydiyyat üçün, məsələn: <code>orxanrustemov433@outlook.com</code>
+        <details class="hint" hidden data-noi18n><summary>Demo hesabları</summary>
+          <div id="demoAccounts"></div>
         </details>
       </div>
 
@@ -109,18 +113,6 @@
           <div id="recentList"></div>
         </div>
       </div>
-      <aside class="chat" id="chat" hidden aria-label="Lumen AI söhbəti">
-        <header class="chat-head">
-          <div><b>Lumen AI</b><small>BDU-nun rəsmi məlumatları əsasında cavab verir</small></div>
-          <button type="button" class="chat-x" id="chatClose" aria-label="Bağla">×</button>
-        </header>
-        <div class="chat-log" id="chatLog" aria-live="polite"></div>
-        <form class="chat-form" id="chatForm">
-          <textarea id="chatText" rows="1" placeholder="Sualınızı yazın..." aria-label="Lumen AI-ya sual"></textarea>
-          <button type="submit">Göndər</button>
-        </form>
-      </aside>
-      <button class="lumen-ai" id="lumenBtn" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 2c1 5 5 9 10 10-5 1-9 5-10 10-1-5-5-9-10-10 5-1 9-5 10-10z"/></svg>Lumen AI</button>
     </div>
     <!-- Müraciətlərim: izləmə -->
     <div id="vMine" hidden>
@@ -161,6 +153,10 @@
       </div>
       <div class="card detail-col" id="detail"><p class="muted">Müraciət seçin.</p></div>
     </div>
+    <div class="card" id="bulkCard" hidden><h2>Oxşar müraciətlər: bir cavab hamısına</h2>
+      <p class="muted">Eyni problem barədə gələn açıq müraciətlər. Uyğun olmayanı çıxarın, bir cavab yazın: hər tələbəyə ayrıca gedəcək.</p>
+      <div id="bulkGroups"></div>
+    </div>
   </section>
 
   <!-- Rəhbərlik -->
@@ -180,6 +176,12 @@
       <p class="muted">Tez-tez təkrarlanan problemlər: eyni mövzuda neçə müraciət gəlib.</p>
       <div id="radar"></div></div>
     <div class="card"><h2>Gecikən müraciətlər</h2><div id="overdue"></div></div>
+    <details class="card dept-mails"><summary><h2 style="display:inline">Şöbə e-poçtları</h2></summary>
+      <p class="muted">Yalnız bildiriş üçündür (yeni yüksək prioritetli müraciət, gecikmə, xatırlatma), giriş üçün deyil. Məktubda tələbənin adı və mətni olmur.</p>
+      <div id="deptMails"></div></details>
+    <details class="card dept-mails" id="staffAccCard"><summary><h2 style="display:inline">Əməkdaş hesabları</h2></summary>
+      <p class="muted">Əməkdaş parolunu unudubsa: sıfırlayın, müvəqqəti parolu ona şəxsən verin. O, daxil olub "Parol" ilə dəyişməlidir.</p>
+      <div id="staffAccs"></div></details>
     <div class="split">
       <div class="card list-col"><h2>Bütün müraciətlər</h2><div id="allList"></div></div>
       <div class="card detail-col" id="adminDetail"><p class="muted">Müraciət seçin.</p></div>
@@ -189,6 +191,7 @@
 
 <div id="toast" role="alert" aria-live="assertive" hidden></div>
 
-<script src="/static/app.js?v=14"></script>
+<script src="/static/i18n.js?v=24"></script>
+  <script src="/static/app.js?v=24"></script>
 </body>
 </html>

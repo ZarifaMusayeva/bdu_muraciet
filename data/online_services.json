@@ -1,0 +1,28 @@
+{
+  "_qeyd": "Onlayn xidmətlərin linkləri və addımları. Arayış: əvvəl myGov, alınmasa dekanlıq (komanda təsdiqi). Fayl olmasa, app.py-dakı DEFAULT_SERVICES işləyir.",
+  "arayis": {
+    "title": "Təhsil aldığınıza dair arayış",
+    "message": "Bu arayışı dekanlığa getmədən myGov-dan onlayn ala bilərsiniz. Orada alınmasa, dekanlığa müraciət göndərin.",
+    "button": "myGov-da al",
+    "url": "https://my.gov.az/",
+    "url_tesdiqlenib": true,
+    "steps": [
+      "myGov portalına (my.gov.az) və ya myGov tətbiqinə daxil olun.",
+      "\"Məlumatlarım\" bölməsində \"Cari ali və orta ixtisas təhsili haqqında məlumatlarım\" hissəsini açın.",
+      "Təhsil məlumatınızı elektron arayış kimi yükləyin və ya lazım olan quruma göndərin.",
+      "Orada tapılmasa və ya qurum dekanlıqdan möhürlü arayış istəyirsə: aşağıdan dekanlığa müraciət göndərin."
+    ],
+    "note": "Sağlamlıq arayışı (Forma 086) başqa sənəddir: onu Tələbə poliklinikası verir.",
+    "fallback_button": "myGov-da alınmadı: dekanlığa müraciət göndər",
+    "source": "Elm və Təhsil Nazirliyi: myGov-da təhsil məlumatları",
+    "source_url": "https://edu.gov.az/az/news-and-updates/21306-1"
+  },
+  "bilet": {
+    "title": "Tələbə bileti",
+    "message": "Rəqəmsal tələbə kartınız mygov tətbiqinin \"Sənədlər\" bölməsindədir. Yeni bilet üçün müraciət göndərək?",
+    "button": "",
+    "url": "",
+    "url_tesdiqlenib": false,
+    "steps": []
+  }
+}
